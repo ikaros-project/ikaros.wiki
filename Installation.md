@@ -5,9 +5,12 @@
 
 3. Install dependencies
 
-`brew update && brew install cmake libpng jpeg-turbo ffmpeg git`
+`brew update && brew install cmake libpng jpeg-turbo ffmpeg git git-lfs`
 
-4. Clone ikaros-project on github
+4. Enable git lfs
+`git lfs install`
+
+5. Clone ikaros-project on github
 
 `git clone http://github.com/ikaros-project/ikaros.git`
 
@@ -15,8 +18,11 @@
 
 1. Install dependencies
 
-`sudo apt-get update && sudo apt-get install cmake g++ libjpeg-turbo8-dev libgsl0-dev libpng-dev libblas-dev curl libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev git git-lfs`
+`sudo apt-get update && sudo apt-get install cmake g++ libjpeg-turbo8-dev libgsl0-dev libpng-dev libblas-dev curl libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev git git-lfs -y`
 
-2. Clone ikaros-project on github
+2. Enable git lfs
+`git lfs install`
+
+3. Clone ikaros-project on github
 
 `git clone http://github.com/ikaros-project/ikaros.git`
