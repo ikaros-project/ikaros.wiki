@@ -3,7 +3,7 @@
 sudo nano /etc/udev/rules.d/99-low_latency-usb.rules
 Add:
 
-`ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\"`
+`ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"`
 Save
 
 Reload drivers
