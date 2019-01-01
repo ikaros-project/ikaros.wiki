@@ -1,0 +1,101 @@
+## Dot notation in connections
+
+The _sourcemodule_ and _targetmodule_ are no longer used. Instead, source and target should be set using dot notation. Instead of the old:
+
+~~~~
+<connection
+   sourcemodule = "S"
+   source = "OUTPUT"
+   targetmodule = "T"
+   target = "INPUT"
+/>
+~~~~
+
+now use:
+
+~~~~
+<connection
+   source = "S.OUTPUT"
+   target = "T.INPUT"
+/>
+~~~~
+
+It is also possible to connect modules that are not in the current group using sequences of group names, e.g.:
+
+~~~~
+<connection
+   source = "A.B.C.OUTPUT"
+   target = "X.Y.Z.INPUT"
+/>
+~~~~
+
+The path to a module can both be global, starting with a dot:
+
+`".A.B.C.OUTPUT"`
+
+or start at the current group:
+
+`".A.B.C.OUTPUT"`
+
+The parent group can be accessed using the name of the parent, e.g.:
+
+`"PAR.C.OUTPUT"`
+
+where PAR is the name of the parent group.
+
+## Separate files for classes and groups
+
+Classes are defined in ikc files. The main element should be named `<class>` and the code should be referenced using the `<link>` element:
+
+~~~~
+<class name="Constant">
+   <link class="Constant" />
+</class>
+~~~~
+
+Other files should use the extension ikg and have a main element named `<group>`:
+
+~~~~
+<group name="Constant">
+   <module name="C" class="Constant" />
+</group >
+~~~~
+
+## Include files
+
+Files can be included in ikc and ikg files using the `<?include?>` processing instruction:
+
+    <?include file="included_file_2.ikc" ?>
+
+## Path attribute
+
+It is now possible to tell Ikaros where to look for an ikc file using the path attribute in module elements:
+~~~~
+    <module class = "included_module" path="BBB/CCC" name = "R3" outputsize="3" />
+~~~~
+ 
+## Ranges in connections
+
+Ranges in connections can be set for arrays using sourceoffset, targetoffset and size:
+~~~~ 
+    <connection
+        source="R.OUTPUT"
+        sourceoffset="0"
+        target="G.INPUT"
+        targetoffset="3"
+        size="3"
+    />
+~~~~
+
+## Variables
+
+Variables can be used attribute values by using a @ sign. For example, @a refers to an attribute a in an enclosing group.
+
+~~~~
+    <module
+        class = "Randomizer"
+        name = "R1"
+        outputsize = "@a"
+    />
+~~~~
+
