@@ -96,7 +96,7 @@ Ranges in connections can be set for arrays using sourceoffset, targetoffset and
 
 ## Variables
 
-Variables can be used attribute values by using a @ sign. For example, @a refers to an attribute a in an enclosing group.
+Variables can be used for attribute values by using a @ sign. For example, @a refers to an attribute a in this or an enclosing group.
 
 ~~~~
     <module
