@@ -29,13 +29,20 @@ It is also possible to connect modules that are not in the current group using s
 />
 ~~~~
 
+Similarly, in input and outputs use:
+
+~~~~
+<input name="X" target="Z.INPUT" />
+<output name="Y" source="M.OUTPUT" />
+~~~~
+
 The path to a module can both be global, starting with a dot:
 
 `".A.B.C.OUTPUT"`
 
 or start at the current group:
 
-`".A.B.C.OUTPUT"`
+`"A.B.C.OUTPUT"`
 
 The parent group can be accessed using the name of the parent, e.g.:
 
@@ -80,8 +87,8 @@ Ranges in connections can be set for arrays using sourceoffset, targetoffset and
 ~~~~ 
     <connection
         source="R.OUTPUT"
-        sourceoffset="0"
         target="G.INPUT"
+        sourceoffset="0"
         targetoffset="3"
         size="3"
     />
@@ -98,4 +105,3 @@ Variables can be used attribute values by using a @ sign. For example, @a refer
         outputsize = "@a"
     />
 ~~~~
-
