@@ -3,5 +3,6 @@
 ## Documentation
 [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
 ## Epi
-[Epi setup](https://github.com/ikaros-project/ikaros/wiki/Epi-setup)  
-[Epi start](https://github.com/ikaros-project/ikaros/wiki/Epi-start)
+[Setup](https://github.com/ikaros-project/ikaros/wiki/Epi-setup)  
+[Start](https://github.com/ikaros-project/ikaros/wiki/Epi-start)  
+[Tips and tricks](https://github.com/ikaros-project/ikaros/wiki/tips-and-tricks)
