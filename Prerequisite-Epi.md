@@ -1,5 +1,4 @@
-1. Compile the fadecandy server for controlling the LED. You can find it on github.
-https://github.com/scanlime/fadecandy/server
+1. [Compile the fadecandy server for controlling the LED](https://github.com/scanlime/fadecandy).
 
 Clone it and compile the server part. To compile it on OS X there is a bug in the makefile. You have to replace two 32 bit flags to 64 flags. 
  
@@ -11,9 +10,9 @@ ifeq ($(UNAME), Darwin)
 LDFLAGS += -m64
 CPPFLAGS += -m64 -DHAVE_POLL_H
 ```
-2. Install FTDI drivers (USB to serial communication) and reduce the latency setting to 1 ms. 
+2. [Set low latency serial communication](https://github.com/ikaros-project/ikaros/wiki/Set-low-latency-serial-communication)
 
-3. Configure the network device that shows up when plugging in Epi. 
+3. Configure the network device (eyes) that shows up when plugging in Epi. 
 
 Set manual IP on the devices: 
 ```
