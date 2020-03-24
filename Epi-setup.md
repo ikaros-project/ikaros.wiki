@@ -1,6 +1,9 @@
 1. [Compile the fadecandy server for controlling the LED](https://github.com/scanlime/fadecandy).
 
-Clone it and compile the server part. To compile it on OS X there is a bug in the makefile. You have to replace two 32 bit flags to 64 flags. 
+
+Clone it and compile the server part. 
+
+To compile it on recent OSX there is an issue in the makefile. You have to replace two 32 bit flags to 64 flags. 
  
 Change the Makefile to:
 
