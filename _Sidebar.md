@@ -3,5 +3,5 @@
 ## Documentation
 [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
 ### Epi
-[Prerequisite Epi](https://github.com/ikaros-project/ikaros/wiki/Prerequisite-Epi)
+[Setup Epi](https://github.com/ikaros-project/ikaros/wiki/Setup-Epi)
 ## Misc
