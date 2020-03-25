@@ -25,7 +25,7 @@ Plug in the device and check the system information. System report -> Hardware -
 </dict>
 ```
 
-Example with USB2Dynamixel dongle:
+USB2Dynamixel device:
 
 `sudo pico /Library/Extensions/FTDIUSBSerialDriver.kext/Contents/Info.plist`
 ```
@@ -57,6 +57,28 @@ Example with USB2Dynamixel dongle:
                 </dict>
 
 ```
+FTDI USB-RS485 Cable:
+```
+<key>FTDI2XXBM</key>
+...
+   <key>idProduct</key>
+   <integer>24577</integer>
+   <key>idVendor</key>
+   <integer>1027</integer>
+</dict>
+```
+
+Dynamixel U2D2 device:
+```
+<key>FT232H</key>
+...
+  <key>idProduct</key>
+  <integer>24596</integer>
+  <key>idVendor</key>
+  <integer>1027</integer>
+</dict>
+```
+
 `sudo touch /Library/Extensions/FTDIUSBSerialDriver.kext/`
 
 `sudo touch /Library/Extensions`
