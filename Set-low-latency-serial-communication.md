@@ -15,6 +15,9 @@ Install FTDI drivers and edit the latency timer.
 Figure out the chipset used by the USB to serial device.
 
 Plug in the device and check the system information. System report -> Hardware -> USB. Convert the product ID and vendor ID in hex to decimal. Find the product ID and Vendor ID in Library/Extensions/FTDIUSBSerialDriver.kext/Contents/Info.plist and add this section 
+
+`sudo pico /Library/Extensions/FTDIUSBSerialDriver.kext/Contents/Info.plist`
+
 ```
 <key>ConfigData</key>
 <dict>
