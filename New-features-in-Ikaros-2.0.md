@@ -78,7 +78,7 @@ Files can be included in ikc and ikg files using the `<?include?>` processing in
 
 It is now possible to tell Ikaros where to look for an ikc file using the path attribute in module elements:
 ~~~~
-    <module class = "included_module" path="BBB/CCC" name = "R3" outputsize="3" />
+    <module class="included_module" path="BBB/CCC" name = "R3" outputsize="3" />
 ~~~~
  
 ## Ranges in connections
