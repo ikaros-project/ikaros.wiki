@@ -105,3 +105,29 @@ Variables can be used for attribute values by using a @ sign. For example, @a r
         outputsize = "@a"
     />
 ~~~~
+
+## Parameter renaming
+
+It is now possible to target a specific module with a parameter element. The following group parameter x sets the p parameter of module M1 but not M2.
+
+~~~~
+    <group x="5">
+        <parameter name="x" target="M1.p" />
+        <module
+            class = "C"
+            name = "M1"
+        />
+        <module
+            class = "C"
+            name = "M2"
+        />
+    </group>
+~~~~
+
+Without the module name all parameters p would be set to the value if x:
+
+~~~~
+    <parameter name="x" target="p" />
+~~~~
+
+This mechanism can only be used to target a module at the top level in the group. A longer path, like in connections are not allowed.
