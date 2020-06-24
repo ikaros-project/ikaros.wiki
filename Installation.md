@@ -12,7 +12,7 @@
 
 4. Clone ikaros-project on github 
 
-`git clone http://github.com/ikaros-project/ikaros.git`
+`git clone https://github.com/ikaros-project/ikaros.git`
 
 ## Linux
 
@@ -26,4 +26,4 @@
 
 3. Clone ikaros-project on github 
 
-`git clone http://github.com/ikaros-project/ikaros.git`
+`git clone https://github.com/ikaros-project/ikaros.git`
