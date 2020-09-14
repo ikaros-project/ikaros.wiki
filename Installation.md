@@ -30,15 +30,19 @@
 
 ## Compile and run Ikaros
 Change directory into ikaros/Build
-cd Build
+
+`cd Build`
 
 Run cmake
-cmake ..
+
+`cmake ..`
 
 Run make
-make
+
+`make`
 
 Run Ikaros
-../Bin/ikaros [PATH TO YOUR IKC FILE]
+
+`../Bin/ikaros [PATH TO YOUR IKC FILE]`
 
 More info how to run Ikaros at ikaros-project.org
