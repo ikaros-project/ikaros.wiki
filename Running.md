@@ -1,16 +1,4 @@
-1. Change directory into ikaros/Build
-
-`cd Build`
-
-2. Run cmake
-
-`cmake ..` 
-
-3. Run make
-
-`make`
-
-4. Run Ikaros
+Run Ikaros
 
 `../Bin/ikaros [PATH TO YOUR IKC FILE]`
 
