@@ -29,20 +29,21 @@
 `git clone https://github.com/ikaros-project/ikaros.git`
 
 ## Compile and run Ikaros
-Change directory into ikaros/Build
+1. Change directory into ikaros/Build
 
 `cd Build`
 
-Run cmake
+2. Run cmake
 
-`cmake ..`
+`cmake ..` 
 
-Run make
+3. Run make
 
 `make`
 
-Run Ikaros
+4. Run Ikaros
 
 `../Bin/ikaros [PATH TO YOUR IKC FILE]`
 
-More info how to run Ikaros at ikaros-project.org
+
+More info how to run Ikaros at [ikaros-project.org](http://www.ikaros-project.org/running/)
