@@ -1,6 +1,6 @@
 ## Installation
 [Installation](https://github.com/ikaros-project/ikaros/wiki/Installation)
-## Running
+## Compile
 [Running](https://github.com/ikaros-project/ikaros/wiki/Compile-and-run-Ikaros)
 ## Documentation
 [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
