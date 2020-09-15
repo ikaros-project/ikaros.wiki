@@ -43,4 +43,4 @@
 
 4. Run Ikaros
 
-`../Bin/ikaros [PATH TO YOUR IKC FILE]`
+`../Bin/ikaros [PATH TO YOUR IKG FILE]`
