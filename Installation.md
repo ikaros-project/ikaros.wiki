@@ -31,7 +31,7 @@
 ## Compile and run Ikaros
 1. Change directory into ikaros/Build
 
-`cd Build`
+`cd ikaros/Build`
 
 2. Run cmake
 
