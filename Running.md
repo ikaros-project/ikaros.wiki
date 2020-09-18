@@ -1,6 +1,6 @@
 Run Ikaros
 
-`../Bin/ikaros [PATH TO YOUR IKC FILE]`
+`../Bin/ikaros [PATH TO YOUR IKG FILE]`
 
 Connect to web interface using a browser
 
@@ -8,3 +8,4 @@ Connect to web interface using a browser
 
 
 More info how to run Ikaros at [ikaros-project.org](http://www.ikaros-project.org/running/)
+
