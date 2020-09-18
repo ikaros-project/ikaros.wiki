@@ -1,7 +1,7 @@
 ## Documentation
-[Installation](https://github.com/ikaros-project/ikaros/wiki/Install)  
+[Install](https://github.com/ikaros-project/ikaros/wiki/Install)  
 [Compile](https://github.com/ikaros-project/ikaros/wiki/Compile)  
-[Running](https://github.com/ikaros-project/ikaros/wiki/Run) 
+[Run](https://github.com/ikaros-project/ikaros/wiki/Run) 
  
 [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
 ## Epi
