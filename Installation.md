@@ -34,26 +34,3 @@ git lfs install
 git clone https://github.com/ikaros-project/ikaros.git
 ```
 
-## Compile and run Ikaros
-1. Change directory into ikaros/Build
-
-```
-cd ikaros/Build
-```
-
-2. Run cmake
-```
-cmake ..
-```
-
-3. Run make
-
-```
-make
-```
-
-4. Run Ikaros
-
-```
-../Bin/ikaros [PATH TO YOUR IKG FILE]
-```
