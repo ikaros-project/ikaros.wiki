@@ -27,7 +27,12 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 cmake -DCMAKE_BUILD_TYPE=Release ..
 ```
 
-2. To compile in parallel use the j flag with the number of parallel processes
+2. To force Cmake to start over the configuration procedure, remove the CMakeCache.txt in the Build directory
+```
+rm CMakeCache.txt 
+```
+
+3. To compile in parallel use the j flag with the number of parallel processes
 ```
 make -j8 
 ```
