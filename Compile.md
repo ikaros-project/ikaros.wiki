@@ -27,7 +27,7 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 cmake -DCMAKE_BUILD_TYPE=Release ..
 ```
 
-2. To compile in parallel use the j flag with the number of parallel processes.
+2. To compile in parallel use the j flag with the number of parallel processes
 ```
 make -j8 
 ```
