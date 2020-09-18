@@ -8,7 +8,9 @@ Connect to web interface using a browser
 127.0.0.1:8000
 ```
 
-Most of the modules has example files of how to use the module. 
+***
+
+Most of the modules have example files of howto use the module. 
 
 If you want to read an image using the **InputJPEG** module folder **../Source/Modules/IOModules/FileInput/InputJPEG/Examples/** will contain a working example.
 ```
