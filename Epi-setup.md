@@ -32,3 +32,6 @@ RightEye
 192.168.30.1
 255.255.255.0
 ```
+
+4. To connect to the blue tooth speaker.
+Speaker name: X-mini WE
