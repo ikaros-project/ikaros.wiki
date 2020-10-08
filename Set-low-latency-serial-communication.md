@@ -4,10 +4,15 @@ Turn off kext security
 
 Reboot in recovery mode (cmd-r).
 
+Run (in terminal):
+
 `csrutil disable`
 
 To check the result
 `csrutil status`
+
+
+Reboot computer
 
 Install FTDI drivers and edit the latency timer.
 [FTDI Driver](https://www.ftdichip.com/Drivers/VCP.htm)
