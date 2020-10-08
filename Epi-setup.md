@@ -17,12 +17,17 @@ CPPFLAGS += -m64 -DHAVE_POLL_H
 
 3. Configure the network device (eyes) that shows up when plugging in Epi. 
 
-Set manual IP on the devices: 
+Set manual IP on the devices:
+
+LeftEye 
+
 ```
 192.168.20.1
 255.255.255.0
 ```
-And 
+
+RightEye
+
 ```
 192.168.30.1
 255.255.255.0
