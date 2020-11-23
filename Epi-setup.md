@@ -13,6 +13,11 @@ ifeq ($(UNAME), Darwin)
 LDFLAGS += -m64
 CPPFLAGS += -m64 -DHAVE_POLL_H
 ```
+
+Start the server:
+
+```./fadecandy/server/fcserver```
+
 2. [Set low latency serial communication](https://github.com/ikaros-project/ikaros/wiki/Set-low-latency-serial-communication)
 
 3. Configure the network device (eyes) that shows up when plugging in Epi. 
