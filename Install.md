@@ -1,5 +1,5 @@
 ## OSX 
-### macOS Catalina (version 10.15)
+### macOS Big Sur (version 11.01)
 
 1. Install [Homebrew The Missing Package Manager for macOS](https://brew.sh)
 
