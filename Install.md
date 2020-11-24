@@ -1,7 +1,7 @@
 ## OSX 
 ### macOS Catalina (version 10.15)
 
-1. Install Homebrew - The missing package manager for OS X
+1. Install [Homebrew The Missing Package Manager for macOS](https://brew.sh)
 
 2. Install dependencies 
 ```
