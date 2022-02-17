@@ -41,10 +41,12 @@ RightEye
 4. To connect to the blue tooth speaker.
 Speaker name: X-mini WE
 
-5. Complie Dynamixel SDK (MAC instructions). Not tested for other OS (findDynamixel.cmake might need to be updated)
+5. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
+MAC instructions:
 git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
 cd DynamixelSDK/c++/build/Mac
 make
 sudo make install
 
+Not tested for other OS (findDynamixel.cmake might need to be updated)
