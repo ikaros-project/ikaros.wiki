@@ -5,5 +5,5 @@
  
 [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
 ## Epi
-[Epi wiki](https://github.com/birgerjohansson/Epi/wiki)
+[Epi github](https://github.com/birgerjohansson/Epi/wiki)
 
