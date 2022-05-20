@@ -1,4 +1,4 @@
-## OSX 
+## MacOS 
 ### macOS Big Sur (version 11.0)
 
 1. Install [Homebrew The Missing Package Manager for macOS](https://brew.sh)
