@@ -5,3 +5,10 @@ More documentation can be found at [www.ikaros-project.org](http://www.ikaros-pr
 -->
 
 # WASP-HS Summer School 2022
+
+## Instructions for the social robotics project with Epi
+
+- A
+- B
+
+
