@@ -1,5 +1,5 @@
 ## Documentation
-[Install](https://github.com/ikaros-project/ikaros/wiki/Installing-Ikaros)  
+[Installing Ikaros](https://github.com/ikaros-project/ikaros/wiki/Installing)  
 [Compile](https://github.com/ikaros-project/ikaros/wiki/Compile)  
 [Run](https://github.com/ikaros-project/ikaros/wiki/Run) 
  
