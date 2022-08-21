@@ -26,7 +26,7 @@ The goal of the project is to gain hands-on experience of working with a robot a
 
 ### Societal consequences
 
-- How could social robotics be used in society? Where could the be used and where should they be avoided? How does the limitation of the social robotics that exist today influence their usefulness?
+- How could social robotics be used in society? Where could the be used and where should they be avoided? How does the limitation of the social robotics that exist today influence their usefulness? What legal issues are rised by social robots?
 
 ### Presentation
 
