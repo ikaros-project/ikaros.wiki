@@ -8,7 +8,7 @@ More documentation can be found at [www.ikaros-project.org](http://www.ikaros-pr
 
 ## Instructions for the social robotics project
 
-The summer school project contains a number of parts that are listed below. Some of them can be dressed concurrently and you need to choose how you want to work on the different tasks in the group.
+The summer school project contains a number of parts that are listed below. Some of them can be adressed concurrently and you need to choose how you want to work on the different tasks in the group.
 
 The goal of the project is to gain hands-on experience of working with a robot and to reflect about the possibilities and limitations of the technique and how they can be used (or misused) in society. This is also relevant to understand other interaction types that are used for communication with AI systems.
 
