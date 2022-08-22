@@ -37,3 +37,15 @@ The goal of the project is to gain hands-on experience of working with a robot a
 Relevant literature can be easily found for example using Google Scholar by searching for "social robots", "robot emotion", "robot ethics" etc. Use the literature as a source of inspiration for your work in your project. 
 
 
+
+# Question for the discussion in small groups
+
+What has been your greatest challenge as a PhD student?
+
+What advice would you like to giva to a new PhD student?
+
+What is the best part of being a PhD student?
+
+How does being part of WASP-HS change your PhD process?
+
+
