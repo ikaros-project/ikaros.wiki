@@ -34,7 +34,10 @@ git lfs install
 git clone https://github.com/ikaros-project/ikaros.git
 ```
 
-[//]: # "### Raspberry pi "
+### Raspberry pi 
+See [[Raspberry pi]]
+
+
 [//]: # "1. Install dependencies "
 [//]: # ""
 [//]: # "```"
