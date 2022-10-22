@@ -16,5 +16,5 @@ git lfs install
 git clone https://github.com/ikaros-project/ikaros.git"
 ```
 
-6. Go to ikaros/Build and run cmake ../
-7. Verify that libjpeg.so is found in /usr/lib/arm-linux-gnueabihf/
+6. Go to `ikaros/Build` and run `cmake ../`
+7. Verify that `libjpeg.so` is found in `/usr/lib/arm-linux-gnueabihf/`
