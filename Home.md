@@ -1,9 +1,9 @@
-<!--
+
 Here you can find information on howto install, compile and run ikaros.
 
 More documentation can be found at [www.ikaros-project.org](http://www.ikaros-project.org/)
--->
 
+<!--
 # WASP-HS Summer School 2022
 
 ## Instructions for the social robotics project
@@ -48,4 +48,4 @@ What is the best part of being a PhD student?
 
 How does being part of WASP-HS change your PhD process?
 
-
+-->
