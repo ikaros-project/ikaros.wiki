@@ -48,8 +48,8 @@ D(1, 2) = 55;			// Preferred way; more efficient
 ```cpp
 D.resize(2, 2);			// Must be contained within original size
 D.resize(2, 3);			// Restore original size
-//D.resize(10, 20);		// throws exception, reallocation not allowed
-// D.resize(1);			// throws exception, rank cannot be changed
+D.resize(10, 20);		// throws exception, reallocation not allowed
+D.resize(1);			// throws exception, rank cannot be changed
 D.resize(0, 0);			// empty matrix is allowed
 ```
 
