@@ -113,9 +113,11 @@ row_count = T.size_y();	// equivalent for two-dimensional matrix ***** check cod
 matrix  I = A;			// I is a copy of A that shares data with A
 
 I(1) = 9;			// Also sets A(1) to 9
+```
 
 ## Assign value (copy into)
 
+```cpp
 A.assign( { 8, 9} );		// set A to { 8, 9 }. Data is copied.
 A.assign(R);			// copy { 7, 8 } from R to A
 A.assign(5);			// set all elements of A to 5, i. e. A = { 5, 5 }
