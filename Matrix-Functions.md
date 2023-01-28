@@ -1,6 +1,5 @@
-# Matrix Functions
 
-## Initialization
+# Initialization
 ```cpp
 matrix A(2,3);			// matrix with 2 rows and 3 columns
 matrix B(2, 3, 4, 5);		// matrix of four dimensions, rank = 4
@@ -9,7 +8,7 @@ matrix C = { 1, 2, 3 };		// one-dimensional matrix with size 3, a single row
 matrix D = { {1, 2, 3 }, { 4, 5, 6} );	// two dimensional matrix with 2 rows and 3 columns
 ```
 
-## Marginal cases
+# Marginal cases
 
 ```cpp
 matrix E;			// empty matrix, rank 0
@@ -27,7 +26,7 @@ D(0, 1) = 42;			// sets element of D
 ```
 
 
-## Submatrix operations
+# Submatrix operations
 
 
 ```cpp
@@ -36,14 +35,14 @@ matrix J= D[1];			// J is a new matrix that shares data with D from row 1 = { 4,
 J(0) = 12;			// Also sets D(1, 0) to 12.
 ```
 
-## Backward compatibility with C arrays
+# Backward compatibility with C arrays
 
 ```cpp
 D[1][2] = 55;			// Equivalent to next row
 D(1, 2) = 55;			// Preferred way; more efficient
 ```
 
-## Resize matrix
+# Resize matrix
 
 ```cpp
 D.resize(2, 2);			// Must be contained within original size
@@ -53,7 +52,7 @@ D.resize(1);			// throws exception, rank cannot be changed
 D.resize(0, 0);			// empty matrix is allowed
 ```
 
-## Get size of matrix
+# Get size of matrix
 
 ```cpp
 D.rank();			// number of dimenions of the underlying array
@@ -69,7 +68,7 @@ D.cols();			// same as size_y()
 
 For two dimensional matrix size(0) = size_y() and size(1) = size_x.
 
-##  Tables
+#  Tables
 
 ```cpp
 matrix T(10, 2);		// 10 rows, 2 columns = maximum storage
@@ -89,13 +88,13 @@ matrix H(2);
 H.pop(T);			//The last row of T is copied to H. No memory allocation.
 ```
 
-##  Making a table on one line
+#  Making a table on one line
 
 ```cpp
 matrix T2 = matrix(10, 2).resize(0, 2).set_name("T2");
 ```
 
-## Accessing a row of a table
+# Accessing a row of a table
 
 ```cpp
 matrix row = T[3];		// row "points" to row 3 of the matrix; will throw exception if there
@@ -107,7 +106,7 @@ row_count = T.size_y();	// equivalent for two-dimensional matrix ***** check cod
 				// x, y, z counts from the back
 ```
 
-## Assignment
+# Assignment
 
 ```cpp
 matrix  I = A;			// I is a copy of A that shares data with A
@@ -115,7 +114,7 @@ matrix  I = A;			// I is a copy of A that shares data with A
 I(1) = 9;			// Also sets A(1) to 9
 ```
 
-## Assign value (copy into)
+# Assign value (copy into)
 
 ```cpp
 A.assign( { 8, 9} );		// set A to { 8, 9 }. Data is copied.
@@ -125,7 +124,7 @@ A.assign(5);			// set all elements of A to 5, i. e. A = { 5, 5 }
 A,reset();			// set all elements of A to 0
 ```
 
-## Scalar operations
+# Scalar operations
 
 ```cpp
 A.add(2);			// Add a scalar to every element of A
@@ -134,12 +133,12 @@ A.multiply(7);
 A.divide(4);
 ```
 
-## Functions can be linked on one line
+# Functions can be linked on one line
 
 ```cpp
 A.add(2).multiply(7);
 
-## element-wise matrix operations
+# element-wise matrix operations
 
 matrix K = { 10, 20 };
 
@@ -149,7 +148,7 @@ A.multiply(K);
 A.divide(K);
 ```
 
-## Apply lambda expressions
+# Apply lambda expressions
 
 ```cpp
 A.apply([](float x) {return x+2; });			// Add 2 to all elements of A
@@ -158,7 +157,7 @@ A.apply(B, C, [](float x, float y) {return x+y; });	// Add elements of B and C a
 ```
 
 
-## Matrix multiplication
+# Matrix multiplication
 
 ```cpp
 matrix L(2, 1);
