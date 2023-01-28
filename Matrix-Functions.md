@@ -1,13 +1,13 @@
 # Matrix Functions
 
 Initialization
-'''C++
+```C++
 matrix A(2,3);			// matrix with 2 rows and 3 columns
 matrix B(2, 3, 4, 5);		// matrix of four dimensions, rank = 4
 
 matrix C = { 1, 2, 3 };		// one-dimensional matrix with size 3, a single row
 matrix D = { {1, 2, 3 }, { 4, 5, 6} );	// two dimensional matrix with 2 rows and 3 columns
-'''
+´´´
 
 // Marginal cases
 
