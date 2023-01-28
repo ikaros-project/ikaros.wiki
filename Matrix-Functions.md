@@ -1,7 +1,7 @@
 # Matrix Functions
 
 Initialization
-```C++
+```cpp
 matrix A(2,3);			// matrix with 2 rows and 3 columns
 matrix B(2, 3, 4, 5);		// matrix of four dimensions, rank = 4
 
