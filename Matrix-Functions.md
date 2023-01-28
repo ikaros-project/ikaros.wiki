@@ -63,7 +63,7 @@ D.size(1);			// size of the second dimension
 D.size_x();			// size of the last dimension
 D.size_y();			// size of the second to last dimenions
 D.size_z();			// etc
-D.ros();				// same as size_x()
+D.rows();				// same as size_x()
 D.cols();			// same as size_y()
 ```
 
