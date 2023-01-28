@@ -39,7 +39,7 @@ J(0) = 12;			// Also sets D(1, 0) to 12.
 ## Backward compatibility with C arrays
 
 ```cpp
-D[1][2] = 55;			// Equivalent to new row
+D[1][2] = 55;			// Equivalent to next row
 D(1, 2) = 55;			// Preferred way; more efficient
 ```
 
