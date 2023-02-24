@@ -31,9 +31,16 @@ std::cout << std::string(r) << std::endl; // will print [0:5][2:4]
 ```
 Set a range from a string:
 ```C++
-range r("[0:5][2:4]");
+range r("[0:5][2:4:-1]");
 ```
-This looks like ranges in Python but the semantics is different. The first value should always be the lower numer even for a negative increment. In addition, a negative increment will generate exactly the same number as a positive but in reverse order.
+This looks like ranges in Python but the semantics is different. The first value should always be the lower number even for a negative increment. A negative increment will generate exactly the same numbers as a positive but in reverse order.
+
+Examples:
+
+```C++
+range r(0,16,7); // generates 0, 7, 14
+range r(0,16,-7); // generates 14, 7, 0
+```
 
 Print numbers 0 to 4.
 
