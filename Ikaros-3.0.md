@@ -17,9 +17,11 @@ range(n,m,-i) // range from n to m-1 with step i in reverse order
 Range over several dimensions
 ```C++
 range r;
-r.push(0, 5);
-r.push(2, 4);
-
+r.push(0, 5); // first dimension goes from 0 to 4
+r.push(2, 4); // second dimension goes from 2 to 3
+```
+Loop over a range in one or several dimensions:
+```C++
 for(; r.more(); r++)
    std::cout << r << std::endl;
 ``
