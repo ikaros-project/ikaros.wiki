@@ -29,6 +29,8 @@ Print a range in bracket style:
 ```C++
 std::cout << std::string(r) << std::endl; // will print [0:5][2:4]
 ```
+This looks like ranges in Python but the semantics is different. Especially for negative increments.
+
 Print numbers 0 to 4.
 
 ```C++
