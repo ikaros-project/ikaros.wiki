@@ -25,11 +25,15 @@ Loop over a range in one or several dimensions:
 for(; r.more(); r++)
    std::cout << r << std::endl;
 ```
-Print a range in bracket style:
+Print a range in bracket style by converting to a string:
 ```C++
 std::cout << std::string(r) << std::endl; // will print [0:5][2:4]
 ```
-This looks like ranges in Python but the semantics is different. Especially for negative increments.
+Set a range from a string:
+```C++
+range r("[0:5][2:4]");
+```
+This looks like ranges in Python but the semantics is different. The first value should always be the lower numer even for a negative increment. In addition, a negative increment will generate exactly the same number as a positive but in reverse order.
 
 Print numbers 0 to 4.
 
