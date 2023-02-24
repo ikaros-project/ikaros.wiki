@@ -24,7 +24,7 @@ Loop over a range in one or several dimensions:
 ```C++
 for(; r.more(); r++)
    std::cout << r << std::endl;
-``
+```
 
 Example: print numbers 0 to 4.
 
