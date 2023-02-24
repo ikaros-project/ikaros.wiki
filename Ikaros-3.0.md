@@ -25,14 +25,13 @@ Loop over a range in one or several dimensions:
 for(; r.more(); r++)
    std::cout << r << std::endl;
 ```
-
+Print a range in bracket style:
+```C++
+std::cout << std::string(r) << std::endl; // will print [0:5][2:4]
+```
 Print numbers 0 to 4.
 
 ```C++
 for(range r=range(0,5);r.more();r++)
    std::cout << r << std::endl;
-```
-Print a range in bracket style:
-```C++
-std::cout << std::string(r) << std::endl; // will print [0:5][2:4]
 ```
