@@ -17,14 +17,20 @@ git lfs install
 git clone https://github.com/ikaros-project/ikaros.git
 ```
 ## Linux
-### Ubuntu 18.04 LTS / 20.04 LTS
+### Ubuntu 22.04 LTS 
 
 1. Install dependencies 
 
 ```
-sudo apt-get update && sudo apt-get install cmake g++ libjpeg-turbo8-dev libgsl0-dev libpng-dev libblas-dev curl libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev git git-lfs -y
+sudo apt-get update && sudo apt-get install cmake g++ libjpeg-turbo8-dev libgsl0-dev libpng-dev libblas-dev curl git git-lfs -y
 ```
 
+Optional FFmpeg. The FFmpeg version from apt-get is old and you need to install a newer version of FFmpeg to use video modules in ikaros.
+
+Install FFmpeg 6 from https://ubuntuhandbook.org/index.php/2023/03/ffmpeg-6-0-released-how-to-install-in-ubuntu-22-04-20-04/ and install the dependencies
+```
+sudo apt-get update && sudo apt-get instal libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev -y
+```
 2. Enable git lfs 
 ```
 git lfs install
