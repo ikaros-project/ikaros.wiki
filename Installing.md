@@ -29,7 +29,7 @@ Optional FFmpeg. The FFmpeg version from apt-get is old and you need to install 
 
 Install FFmpeg 6 from https://ubuntuhandbook.org/index.php/2023/03/ffmpeg-6-0-released-how-to-install-in-ubuntu-22-04-20-04/ and install the dependencies
 ```
-sudo apt-get update && sudo apt-get instal libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev -y
+sudo apt-get update && sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev -y
 ```
 2. Enable git lfs 
 ```
