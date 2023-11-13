@@ -38,7 +38,7 @@ Using dynamic libraries located in /usr/local/lib causes a
 ```
 "Library not loaded: ./libdxl_mac_cpp.dylib"
 ```
-The path /use/local/lib is no longer in the dynamic library path. For now a workaround is to start ikaros using the ***DYD_LIBRARY_PATH*** variable.
+The path /use/local/lib is no longer in the dynamic library path. For now a workaround is to start ikaros using the ***DYLD_LIBRARY_PATH*** variable.
 ```
-DYD_LIBRARY_PATH=/usr/local/lib ../Bin/ikaros
+DYLD_LIBRARY_PATH=/usr/local/lib ../Bin/ikaros
 ```
