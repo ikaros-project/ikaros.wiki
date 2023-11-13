@@ -30,3 +30,11 @@ Also user controls for the graphical interface can be tested
 
 More info how to run Ikaros at [ikaros-project.org](http://www.ikaros-project.org/running/)
 
+***
+
+Runtime error on MacOS 14.1.1
+
+Using dynamic libraries located in /usr/local/lib causes a "Library not loaded: ./libdxl_mac_cpp.dylib". The path /use/local/lib is no longer in the dynamic library path. For now a workaround is to start ikaros using the DYD_LIBRARY_PATH flag.
+```
+DYD_LIBRARY_PATH=/usr/local/lib ../Bin/ikaros
+```
