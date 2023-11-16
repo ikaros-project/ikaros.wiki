@@ -94,12 +94,17 @@ m.name = "m"
 m.print();
 ```
 
-Individual dimensions can also be named:
+Individual elements of a dimensions can also be named:
 
 ```C++
 m.set_labels("row_name", "column_name");
-m.print()
+m.print();
 ```
 
+To inspect the internal structure of a matrix use the function info() to print all internal values:
 
+```C++
+´
+m.info();
+``
 
