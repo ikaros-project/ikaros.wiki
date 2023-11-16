@@ -48,3 +48,18 @@ Print numbers 0 to 4.
 for(range r=range(0,5);r.more();r++)
    std::cout << r << std::endl;
 ```
+
+# Matrices
+
+The matrix is the most fundamental data type in Ikaros. It is used for all communication between modules and for computation within every module. A matrix in Ikaros is a multidimensional array of floats. Some would argue that a matrix should always have two dimensions, but in many cases it makes sense to generalize the notion of a matrix to higher dimensions. Sometimes, such structures are referred to as tensors, but as mathematical objects this assumes that a very specific set of tensor operation are available. In Ikaros, we take amore pragmatic approach and call all arrays (or tables) of floats a matrix.
+
+
+A matrix is characterised by its rank and its size. The rank describes the dimensionality of the matrix. A normal two-dimensional matrix has rank 2. This can also be called a table. A row of floats has rank 1. And a single scalar value has rank 0. This allows for a matrix algebra of matrices that includes operations that changes the dimensionality of a matrix.
+
+The size of a matrix is the number of values in each dimensions. Foe example, a 2x3 matrix has two rows of three elements each. Its rank is 2.
+
+A matrix in Ikaros cane be defined inline as
+
+matrix m = {{1, 2, 3}, {4, 5, 6}};
+
+This would create a 2x3 matrix and assign it to the variable m.
