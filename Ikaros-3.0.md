@@ -58,8 +58,10 @@ A matrix is characterised by its rank and its size. The rank describes the dimen
 
 The size of a matrix is the number of values in each dimensions. Foe example, a 2x3 matrix has two rows of three elements each. Its rank is 2.
 
-A matrix in Ikaros cane be defined inline as
+A matrix in Ikaros can be defined inline as
 
+```C++
 matrix m = {{1, 2, 3}, {4, 5, 6}};
+```
 
 This would create a 2x3 matrix and assign it to the variable m.
