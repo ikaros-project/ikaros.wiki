@@ -58,10 +58,48 @@ A matrix is characterised by its rank and its size. The rank describes the dimen
 
 The size of a matrix is the number of values in each dimensions. Foe example, a 2x3 matrix has two rows of three elements each. Its rank is 2.
 
-A matrix in Ikaros can be defined inline as
+A two dimensional matrix in Ikaros can be defined inline as
 
 ```C++
 matrix m = {{1, 2, 3}, {4, 5, 6}};
 ```
 
 This would create a 2x3 matrix and assign it to the variable m.
+
+## Printing a matrix
+
+We can print the matrix using
+
+```C++
+std::cout << m << std::endl;
+```
+Alternatively, the print function can be used:
+
+```C++
+m.print();
+```
+
+The print function also allows for a variable name to be added:
+
+```C++
+m.print("m");
+```
+
+## Naming matrix and dimensions
+
+A matrix can be given a name that is used when it is printed:
+
+```C++
+m.name = "m"
+m.print();
+```
+
+Individual dimensions can also be named:
+
+```C++
+m.set_labels("row_name", "column_name");
+m.print()
+```
+
+
+
