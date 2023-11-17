@@ -101,14 +101,15 @@ m.print("m");
 A matrix can be given a name that is used when it is printed:
 
 ```C++
-m.name = "m"
+m.set_name ("m")
 m.print();
 ```
 
 Individual elements of a dimensions can also be named:
 
 ```C++
-m.set_labels("row_name", "column_name");
+m.set_labels(0, "Row1", "Row2");
+m.set_labels(1, "Col1", "Col2, Col3");
 m.print();
 ```
 
@@ -118,3 +119,8 @@ To inspect the internal structure of a matrix use the function info() to print a
 m.info();
 ``
 
+The JSON representation of atrsing can be obtained by the json() function:
+
+```C++
+std::string s = m.json();
+``
