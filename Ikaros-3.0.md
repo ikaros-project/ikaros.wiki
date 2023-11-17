@@ -115,7 +115,6 @@ m.print();
 To inspect the internal structure of a matrix use the function info() to print all internal values:
 
 ```C++
-´
 m.info();
 ``
 
