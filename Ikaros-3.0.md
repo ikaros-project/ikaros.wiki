@@ -58,24 +58,40 @@ A matrix is characterised by its rank and its size. The rank describes the dimen
 
 The size of a matrix is the number of values in each dimensions. Foe example, a 2x3 matrix has two rows of three elements each. Its rank is 2.
 
+## Creating a matrix
+
+The simples way to declare a matrix is as:
+
+```C++
+matrix m;
+```
+
+This will create an empty matrix of rank 0.
+
+A matrix can alos be created with a particular size, for example:
+
+```C++
+matrix m(4,2,3);
+```
+
+This would create a matrix of rank three with the sizes 4, 2 and 3 for the three dimensions.
+
+Matrices can be initialized from an initialization list.
 A two dimensional matrix in Ikaros can be defined inline as
 
 ```C++
 matrix m = {{1, 2, 3}, {4, 5, 6}};
 ```
 
-This would create a 2x3 matrix and assign it to the variable m.
+This would create a 2x3 matrix and assign it to the variable m. This type of initialization also works for higher dimensions.
 
-
-This type of initialization also works for higher dimensions.
-
-A matrix can also be initialized from a string. This only works for one or two-dimensional matrices:
+A matrix can be assiged from a string. This only works for one or two-dimensional matrices. A comma is used to separate individual values on a row and a semicolon is used to end a row.
 
 ```C++
 matrix m = "1, 2; 3 4";
 ```
 
-Here a comma is used to separate individual values on a row and a semicolon is used to end a row.
+
 
 ## Printing a matrix
 
