@@ -10,7 +10,7 @@ The size of a matrix is the number of values in each dimensions. Foe example, a 
 
 ## Creating a matrix
 
-The simples way to declare a matrix is as:
+The simplest way to declare a matrix is as:
 
 ```C++
 matrix m;
@@ -91,6 +91,15 @@ The JSON representation of atrsing can be obtained by the json() function:
 std::string s = m.json();
 ```
 
+## Accessing the elements of a matrix
+
+Elements of a matrix are accessed using parenthesis notation
+
+```C++
+m(1,2) = 42;
+
+x = m(1,2);
+```
 
 
 # Ranges
