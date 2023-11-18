@@ -1,4 +1,4 @@
-This page contains ongoing documentation of various aspects of Ikaros version 3. It
+This page contains ongoing documentation of various aspects of Ikaros version 3.
 # Matrices
 
 The matrix is the most fundamental data type in Ikaros. It is used for all communication between modules and for computation within every module. A matrix in Ikaros is a multidimensional array of floats.
