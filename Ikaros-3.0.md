@@ -41,6 +41,27 @@ A matrix can be assiged from a string. This only works for one or two-dimensiona
 matrix m = "1, 2; 3 4";
 ```
 
+## Accessing the elements of a matrix
+
+Elements of a matrix are accessed using parenthesis notation. For a two-dimensional matrix the first index is the row and the second is the column.
+
+```C++
+m(1,2) = 42;
+x = m(1,2);
+```
+
+Submatrices are accessed using square brackets. For a two dimensional matrix the following would access the second row:
+
+```C++
+m[1];
+```
+
+The same notation works for higher dimensional matrices. This means that elements can also be accessed using square brackets, but this is less efficient:
+
+```C++
+m[1][2] = 42;
+x = m[1][2];
+```
 
 
 ## Printing a matrix
@@ -90,17 +111,6 @@ The JSON representation of atrsing can be obtained by the json() function:
 ```C++
 std::string s = m.json();
 ```
-
-## Accessing the elements of a matrix
-
-Elements of a matrix are accessed using parenthesis notation
-
-```C++
-m(1,2) = 42;
-
-x = m(1,2);
-```
-
 
 # Ranges
 
