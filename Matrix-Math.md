@@ -63,3 +63,17 @@ C.matmul(A, B);
 Here, C must be either empty or have the correct size for the resulting multiplication.
 
 
+# Correlation and Convolution
+
+Correlation and convolution have similar interfaces and both applies a kernel matix to an image. Note that for correlation the indices order is the same for image and kernel, but for actual convolution the indexing of the kernel is reversed. (In the image processing literature, correlation is often called convolution although this is not technically correct). Make sure you use the correct function.
+
+Given an image I and a kernel K and a result matrix R, the functions operates as in the example below:
+
+
+```C++
+R.corr(I,K);
+R.conv(I,K);
+```
+
+
+
