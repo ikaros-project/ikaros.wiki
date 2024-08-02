@@ -59,7 +59,7 @@ float product();
 float min();
 float max();
 float average();
- float median();
+float median();
 ```
 
 
@@ -70,7 +70,7 @@ Two matrices can be multiplied with the matmul function:
 ```C++
 
 ```
-
+C.matmul(A,B);
 Here, C must be either empty or have the correct size for the resulting multiplication.
 
 
