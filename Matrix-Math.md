@@ -49,15 +49,26 @@ C.add(A, B);
 
 In this case, C must be either empty or have the same dimensionality as A and B.
 
+# Matrix reduce functions
+
+These are function that operates on all the elements of a matrix and produces a scalar result:
+
+```C++
+float sum();
+float product();
+float min();
+float max();
+float average();
+ float median();
+```
+
+
 # Matrix multiplication
 
 Two matrices can be multiplied with the matmul function:
 
 ```C++
-matrix A = {{1, 2}, {3, 4}};
-matrix B = {{0, -1}, {7, 2}};
-matrix C;
-C.matmul(A, B);
+
 ```
 
 Here, C must be either empty or have the correct size for the resulting multiplication.
