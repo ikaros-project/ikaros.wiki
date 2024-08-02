@@ -1,4 +1,13 @@
-# Group Files
+Group files have the file extension .ikg and describe a model to be run in Ikaros. Group files can be written manually as an XML text file or saved from the web interface.
+
+A group file defines the modules to run and the connections between them.
+
+A minimal group file contains a group without any modules:
+
+```xml
+<group name="MyModel" >
+</group>
+```
 
 ## Dot notation in connections
 
