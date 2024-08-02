@@ -32,36 +32,25 @@ Finally, the modules need to be connected using a connection element:
 
 The added connection will connect the output of the module MyConstant to the input of the module MyPrint. The the output is called OUTPUT and the input is called INPUT, but in general they can have other names. You will need to consult the documentation for the module classes used to know the names of inputs and outputs.
 
-It is also possible to connect modules that are not in the current group using sequences of group names, e.g.:
+It is also possible to connect modules that are not in the current group using sequences of group and module names, e.g.:
 
-~~~~
+```xml
 <connection
    source = "A.B.C.OUTPUT"
    target = "X.Y.Z.INPUT"
 />
-~~~~
+```
 
-Similarly, in input and outputs use:
+Each element in the path A.B.C either refers to a subgroup or a parent group.
 
-~~~~
-<input name="X" target="Z.INPUT" />
-<output name="Y" source="M.OUTPUT" />
-~~~~
-
-The path to a module can both be global, starting with a dot:
+The path to a module can also be global, starting with a dot:
 
 `".A.B.C.OUTPUT"`
 
-or start at the current group:
+## Ranges in connections
 
-`"A.B.C.OUTPUT"`
 
-The parent group can be accessed using the name of the parent, e.g.:
-
-`"PAR.C.OUTPUT"`
-
-where PAR is the name of the parent group.
-
+<!--
 ## Separate files for classes and groups
 
 Classes are defined in ikc files. The main element should be named `<class>` and the code should be referenced using the `<link>` element:
@@ -143,3 +132,5 @@ Without the module name all parameters p would be set to the value if x:
 ~~~~
 
 This mechanism can only be used to target a module at the top level in the group. A longer path, like in connections are not allowed.
+
+-->
