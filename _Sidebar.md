@@ -5,8 +5,8 @@
  
 ## Files
 
-- [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
-
+- [Group Files](https://github.com/ikaros-project/ikaros/wiki/group-files)
+- [Class Files](https://github.com/ikaros-project/ikaros/wiki/class-files)
 ## Programming
 
 - [Ikaros 3.0](https://github.com/ikaros-project/ikaros/wiki/Ikaros-3.0)
