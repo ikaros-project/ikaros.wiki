@@ -100,6 +100,48 @@ The print function also allows for a variable name to be added:
 m.print("m");
 ```
 
+## Getting information about a matrix
+
+The internal data structures of a matrix can be printed using info()
+
+```C++
+m.info();
+```
+
+The rank of a matrix is obtained using the rank function. This is the dimensionality of the matrix (and not the matrix rank (that can be obtained using the matrank-function instead, once implemented...):
+
+```C++
+m.rank();
+```
+
+The size of each dimension of a matrix is obtained using the shape function:
+
+```C++
+std::vector<int> s =  m.shape();
+```
+
+The total number of elements in a matrix is given by the size function:
+
+```C++
+int s =  m.size();
+```
+
+The size of an individual dimension is accessed using the size function with an index:
+
+```C++
+int s =  m.size(1);
+```
+
+There are number of convenience functions to access eth sizes of two dimensional matrices:
+
+```C++
+    m.rows();
+    m.cols();
+    m.size_x();
+    m.size_y();
+```
+
+
 ## Naming matrix and dimensions
 
 A matrix can be given a name that is used when it is printed:
