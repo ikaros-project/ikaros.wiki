@@ -10,9 +10,9 @@
 
 # Programming
 
-### Writing a Module
+## Writing a Module
 
-### Data Structures
+## Data Structures
 
 - [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
 - [Ranges](https://github.com/ikaros-project/ikaros/wiki/ranges)
