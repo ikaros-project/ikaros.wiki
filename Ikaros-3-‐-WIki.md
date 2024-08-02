@@ -1,3 +1,4 @@
+We are transitioning to version 3 of Ikaros. All information in the wiki may not be up to date.
 
 Here you can find information on howto install, compile and run ikaros.
 
