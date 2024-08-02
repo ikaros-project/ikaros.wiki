@@ -89,9 +89,31 @@ You can also use an empty bracket to copy the source range to the target. The fo
 <connection source = "A.OUTPUT[3:5]" target = "B.INPUT[3:5]" />
 ```
 
+Empty brackets are needed to indicate the dimensionality of the target in some cases. For examples [][] indicates that data should copied to a two dimensional matrix. The actual ranges is copies from the source range.
 
+## Multidimensional connections
 
+For multidimensional connections several brackets are used. For example, to copy a submatrix the following notation can be used:
 
+```xml
+<connection source = "A.OUTPUT[3:5][4:7]" target = "B.INPUT[][]" />
+```
+
+## Step sizes
+
+The step size of of a range can be set using a second colon. For example, 0:10:2 would copy every second element:
+
+```xml
+<connection source = "A.OUTPUT[0:10:2" target = "B.INPUT" />
+```
+
+If a negative step size is used, a the elements will be copied in reverse:
+
+```xml
+<connection source = "A.OUTPUT[0:10:-2" target = "B.INPUT" />
+```
+
+This notation is similar to ranges in Python but the result is slightly differents in that a negative step will produce the ecat same element as as a positive step but in reverse order. For example 0:10:2 will produce the sequence 0, 2, 4, 6, 8 while the 0:10:-2 will produce 8, 6, 4, 2, 0.
 
 <!--
 ## Separate files for classes and groups
