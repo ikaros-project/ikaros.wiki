@@ -131,7 +131,9 @@ The json-function can be use to generate a string with the json-representation o
     std::string s = d.json()
     std::cout << s << std::endl;
 ```
-## More
+## Other Functions
+
+Use contains() to check if an attribute is included in a dictionary.
 
 ```C++
     d.contains("x");
