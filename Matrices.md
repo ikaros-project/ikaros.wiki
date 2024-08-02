@@ -60,6 +60,26 @@ m[1][2] = 42;
 x = m[1][2];
 ```
 
+Note that it is possible to access a part of a matrix with the bracked notaion but not using the parantheses notaition. For example, if m is a three dimensional natrix:
+
+```C++
+matrix m = {{{1, 2}, {3, 4}}, {{5, 6}, {7, 8}}};
+
+matrix x = m[1];    // This is ok, x = {{5, 6}, {7, 8}}
+matrix y = m(1);    // This is an error and will throw and exception
+```
+
+By default matrix data is shared but can be copied using the copy() function.
+
+```C++
+matrix m = {1, 2};
+matrix n = m;
+
+matrix o;
+o.copy(m);
+
+n(1) = 5; // Both m and n will now be {1, 5} but o is still {1, 2}
+```
 
 ## Printing a matrix
 
