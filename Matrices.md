@@ -35,8 +35,12 @@ This would create a 2x3 matrix and assign it to the variable m. This type of ini
 A matrix can be assiged from a string. This only works for one or two-dimensional matrices. A comma is used to separate individual values on a row and a semicolon is used to end a row.
 
 ```C++
-matrix m = "1, 2; 3 4";
-```
+matrix m = "1, 2; 3 4"; // 2x2 matrix
+
+matrix n = "1, 2";  // Row vector
+
+matrix o = "1; 2";  // Column vector
+````
 
 ## Accessing the elements of a matrix
 
