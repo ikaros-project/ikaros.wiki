@@ -72,11 +72,21 @@ You can also specify ranges using a colon:
 This will send elements 3 and 4 from the OUTPUT to 7 and 8 in the input. Note that the final number is not included in the range. If the target range us omitted, the data is send to the first elements of the input. The following two connections are equivalent:
 
 ```xml
-<connection source = "A.OUTPUT[3:5]" target = "B.INPUT[7:9]" />
+<connection source = "A.OUTPUT[3:5]" target = "B.INPUT[0:2]" />
 ```
 
 ```xml
+<connection source = "A.OUTPUT[3:5]" target = "B.INPUT" />
+```
+
+You can also use an empty bracket to copy the source range to the target. The following two connections are equivalent:
+
+```xml
 <connection source = "A.OUTPUT[3:5]" target = "B.INPUT[]" />
+```
+
+```xml
+<connection source = "A.OUTPUT[3:5]" target = "B.INPUT[3:5]" />
 ```
 
 
