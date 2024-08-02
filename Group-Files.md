@@ -49,6 +49,39 @@ The path to a module can also be global, starting with a dot:
 
 ## Ranges in connections
 
+By default, the complete output is set to the connected input but it is also possible to select only parts of an output to be send to an input. This is controlled by brackets added to the source and target names. For a one-dimensional output or input use th following notation:
+
+```xml
+<connection
+   source = "A.OUTPUT[3]"
+   target = "B.INPUT[7]"
+/>
+```
+
+This will send element 3 of the output to element 7 of the input. This will also assure that the input of B is at least 8 = (7+1) elements.
+
+You can also specify ranges using a colon:
+
+```xml
+<connection
+   source = "A.OUTPUT[3:5]"
+   target = "B.INPUT[7:9]"
+/>
+```
+
+This will send elements 3 and 4 from the OUTPUT to 7 and 8 in the input. Note that the final number is not included in the range. If the target range us omitted, the data is send to the first elements of the input. The following two connections are equivalent:
+
+```xml
+<connection source = "A.OUTPUT[3:5]" target = "B.INPUT[7:9]" />
+```
+
+```xml
+<connection source = "A.OUTPUT[3:5]" target = "B.INPUT[]" />
+```
+
+
+
+
 
 <!--
 ## Separate files for classes and groups
