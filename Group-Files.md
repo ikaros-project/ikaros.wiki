@@ -18,7 +18,7 @@ The main group must have a name attributes. Modules are included using the modul
 </group>
 ```
 
-Each module can have a number of attributes that are specific to each module but the name and class attributes are always required. The name must be unique within the group and the class declares the actual code for the module. A large number of module classes are available in Ikaros and the docuementation for each of them can be found under the directory Source/Modules at GitHub.
+Each module can have a number of attributes that are specific to each module but the name and class attributes are always required. The name must be unique within the group and the class declares the actual code for the module. A large number of module classes are available in Ikaros and the documentation for each of them can be found under the directory Source/Modules at GitHub.
 
 Finally, the modules need to be connected using a connection element:
 
