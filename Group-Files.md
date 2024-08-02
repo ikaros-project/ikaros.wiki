@@ -49,7 +49,7 @@ The path to a module can also be global, starting with a dot:
 
 ## Ranges in connections
 
-By default, the complete output is set to the connected input but it is also possible to select only parts of an output to be send to an input. This is controlled by brackets added to the source and target names. For a one-dimensional output or input use th following notation:
+By default, the complete output is set to the connected input but it is also possible to select only parts of an output to be send to an input. This is controlled by brackets added to the source and target names. For a one-dimensional output or input use the following notation:
 
 ```xml
 <connection
