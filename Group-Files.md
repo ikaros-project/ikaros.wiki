@@ -32,29 +32,6 @@ Finally, the modules need to be connected using a connection element:
 
 The added connection will connect the output of the module MyConstant to the input of the module MyPrint. The the output is called OUTPUT and the input is called INPUT, but in general they can have other names. You will need to consult the documentation for the module classes used to know the names of inputs and outputs.
 
-
-## Dot notation in connections
-
-The _sourcemodule_ and _targetmodule_ are no longer used. Instead, source and target should be set using dot notation. Instead of the old:
-
-~~~~
-<connection
-   sourcemodule = "S"
-   source = "OUTPUT"
-   targetmodule = "T"
-   target = "INPUT"
-/>
-~~~~
-
-now use:
-
-~~~~
-<connection
-   source = "S.OUTPUT"
-   target = "T.INPUT"
-/>
-~~~~
-
 It is also possible to connect modules that are not in the current group using sequences of group names, e.g.:
 
 ~~~~
