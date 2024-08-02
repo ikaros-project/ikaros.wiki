@@ -3,14 +3,16 @@
 - [Compile](https://github.com/ikaros-project/ikaros/wiki/Compile)  
 - [Run](https://github.com/ikaros-project/ikaros/wiki/Run) 
  
-# Files
+# File Types
 
 - [Group Files](https://github.com/ikaros-project/ikaros/wiki/group-files)
 - [Class Files](https://github.com/ikaros-project/ikaros/wiki/class-files)
 
 # Programming
 
-### Data Structures
+## Writing a Module
+
+## Data Structures
 
 - [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
 - [Ranges](https://github.com/ikaros-project/ikaros/wiki/ranges)
