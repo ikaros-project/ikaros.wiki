@@ -113,7 +113,7 @@ If a negative step size is used, a the elements will be copied in reverse:
 <connection source = "A.OUTPUT[0:10:-2" target = "B.INPUT" />
 ```
 
-This notation is similar to ranges in Python but the result is slightly differents in that a negative step will produce the ecat same element as as a positive step but in reverse order. For example 0:10:2 will produce the sequence 0, 2, 4, 6, 8 while the 0:10:-2 will produce 8, 6, 4, 2, 0.
+This notation is similar to ranges in Python but the result is slightly differents in that a negative step will produce the exact same element as as a positive step but in reverse order. For example 0:10:2 will produce the sequence 0, 2, 4, 6, 8 while the 0:10:-2 will produce 8, 6, 4, 2, 0.
 
 <!--
 ## Separate files for classes and groups
