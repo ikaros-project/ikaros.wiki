@@ -5,9 +5,20 @@ A group file defines the modules to run and the connections between them.
 A minimal group file contains a group without any modules:
 
 ```xml
-<group name="MyModel" >
+<group name="MyModel">
 </group>
 ```
+
+The main group must have a name attributes. Modules are included using the module element.
+
+```xml
+<group name="MyModel">
+   <module name="MyConstant" class="Constant"  data="1, 2, 3" />
+   <module name="MyPrint" class="Print" />
+</group>
+```
+
+
 
 ## Dot notation in connections
 
