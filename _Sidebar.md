@@ -9,7 +9,7 @@
 - [Class Files](https://github.com/ikaros-project/ikaros/wiki/class-files)
 ## Programming
 
-- [Ikaros 3.0](https://github.com/ikaros-project/ikaros/wiki/Ikaros-3.0)
+- [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
 
 ## Epi the Robot
 [Epi github](https://github.com/birgerjohansson/Epi/wiki)
