@@ -15,7 +15,7 @@ matrix m;
 
 This will create an empty matrix of rank 0.
 
-A matrix can alos be created with a particular size, for example:
+A matrix can also be created with a particular size, for example:
 
 ```C++
 matrix m(4,2,3);
