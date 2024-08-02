@@ -3,7 +3,7 @@
 - [Compile](https://github.com/ikaros-project/ikaros/wiki/Compile)  
 - [Run](https://github.com/ikaros-project/ikaros/wiki/Run) 
  
-## File
+## Files
 
 - [Features Ikaros 2.0](https://github.com/ikaros-project/ikaros/wiki/New-features-in-Ikaros-2.0)
 
