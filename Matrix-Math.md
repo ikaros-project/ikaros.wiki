@@ -20,7 +20,7 @@ m.add(5);
 
 # Element-wise functions with two matrices
 
-The folloing functions modifies the value of each element wit a value from another matrix. Both matrices must have the same dimensions.
+The following functions modifies the value of each element wit a value from another matrix. Both matrices must have the same dimensions.
 
 ```C++
 matrix & add(matrix A);
