@@ -1,6 +1,6 @@
 This page describes some of the basic mathematical functions that are included in the ikaros matrix class. For basic matrix operations see [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
 
-# Element-wise functions with scalar. 
+# Element-wise functions with scalar
 
 Each element of a matrix is modified with the constant c.
 
@@ -18,7 +18,7 @@ matrix m = {{1, 2}, {3, 4}};
 m.add(5);
 ```
 
-# Element-wise functions with two matrices.
+# Element-wise functions with two matrices
 
 The folloing functions modifies the value of each element wit a value from another matrix. Both matrices must have the same dimensions.
 
