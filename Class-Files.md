@@ -19,4 +19,6 @@ The possible values of a parameter can be constrained by the options attribute. 
 
 ```
 
+In addition, parameters, inputs and outputs should also include a description attribute that describes the function of it.
+
 
