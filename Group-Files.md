@@ -18,6 +18,19 @@ The main group must have a name attributes. Modules are included using the modul
 </group>
 ```
 
+Each module can have a number of attributes that are specific to each module but the name and class attributes are always required. The name must be unique within the group and the class declares the actual code for the module. A large number of module classes are available in Ikaros and the docuementation for each of them can be found under the directory Source/Modules at GitHub.
+
+Finally, the modules need to be connected using a connection element:
+
+```xml
+<group name="MyModel">
+   <module name="MyConstant" class="Constant"  data="1, 2, 3" />
+   <module name="MyPrint" class="Print" />
+   <connection source="MyConstant.OUTPUT" target="MyPrint.INPUT" />
+</group>
+```
+
+The added connection will connect the output of the module MyConstant to the input of the module MyPrint. The the output is called OUTPUT and the input is called INPUT, but in general they can have other names. You will need to consult the documentation for the module classes used to know the names of inputs and outputs.
 
 
 ## Dot notation in connections
