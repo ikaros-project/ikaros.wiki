@@ -15,6 +15,7 @@
 ## Data Structures
 
 - [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
+- [Matrix Math](https://github.com/ikaros-project/ikaros/wiki/matrix-math)
 - [Ranges](https://github.com/ikaros-project/ikaros/wiki/ranges)
 - [Dictionaries](https://github.com/ikaros-project/ikaros/wiki/dictionaries)
 
