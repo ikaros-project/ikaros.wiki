@@ -103,7 +103,7 @@ To inspect the internal structure of a matrix use the function info() to print a
 m.info();
 ```
 
-The JSON representation of atrsing can be obtained by the json() function:
+The JSON representation of a string can be obtained by the json() function:
 
 ```C++
 std::string s = m.json();
