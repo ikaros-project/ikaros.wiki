@@ -27,12 +27,10 @@ It is possible to select which model to run from the command line and to set a n
 
     filename :   ikg-file to load
 
-
-
-
+Variables that are set at the command line are inherited from the top group and accessible in all groups and modules.
 
 ***
-Most of the modules have example files of howto use the module. 
+Most of the modules have example files of howto use the modules that can be found using the Open dialog. 
 
 If you want to read an image using the **InputJPEG** module folder **../Source/Modules/IOModules/FileInput/InputJPEG/Examples/** will contain a working example.
 ```
