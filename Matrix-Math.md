@@ -60,6 +60,11 @@ float min();
 float max();
 float average();
 float median();
+
+/ Example use
+
+matrix m = {1, 2, 3};
+float s  = m.average();
 ```
 
 
