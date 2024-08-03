@@ -1,4 +1,4 @@
-Run Ikaros
+Running Ikaros
 
 1. Assuming you have just [compiled ikaros](https://github.com/ikaros-project/ikaros/wiki/Compile) and is standing in the Build directory, use the following command to start:
 
@@ -7,8 +7,14 @@ Run Ikaros
 ```
 2. Open a browser and enter the URL http://localhost:8000.
 
-***
+This will show the interactive editor where you can open and run models or build your own.
 
+# Command line options
+
+
+
+
+***
 Most of the modules have example files of howto use the module. 
 
 If you want to read an image using the **InputJPEG** module folder **../Source/Modules/IOModules/FileInput/InputJPEG/Examples/** will contain a working example.
