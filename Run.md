@@ -1,8 +1,17 @@
 Run Ikaros
+
+1. Open the terminal and move to the ikaros directory:
+
 ```
-../Bin/ikaros
+cd IKAROS_DIRECTORY
 ```
-Open a browser and enter the URL http://localhost:8000
+
+2. Start ikaros
+
+```
+Bin/ikaros
+```
+3. Open a browser and enter the URL http://localhost:8000.
 
 ***
 
