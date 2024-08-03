@@ -10,7 +10,9 @@
 
 # Programming
 
-## Writing a Module
+## Writing Modules
+
+- [Writing a Simple Module](https://github.com/ikaros-project/ikaros/wiki/Writing-a-Simple-Module)
 
 ## Data Structures
 
