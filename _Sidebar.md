@@ -17,6 +17,7 @@
 - [Matrices](https://github.com/ikaros-project/ikaros/wiki/matrices)
 - [Matrix Math](https://github.com/ikaros-project/ikaros/wiki/matrix-math)
 - [Matrix Stack and Tables](https://github.com/ikaros-project/ikaros/wiki/Matrix-Stack-and-Tables)
+- [Matrix Extras](https://github.com/ikaros-project/ikaros/wiki/Matrix-Extras)
 - [Ranges](https://github.com/ikaros-project/ikaros/wiki/ranges)
 - [Dictionaries](https://github.com/ikaros-project/ikaros/wiki/dictionaries)
 
