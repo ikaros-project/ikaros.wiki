@@ -17,6 +17,8 @@ Tick()
 }
 ```
 
+# Checking if anything is connected to an input.
+
 When a matrix is used as an input to a module, it is possible to test if it is connected using the connected-function:
 
 ```C++
