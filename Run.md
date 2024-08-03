@@ -1,6 +1,6 @@
 Run Ikaros
 
-1. Assuming you have just build ikaros and is standing in the Build directory, use the following command to start:
+1. Assuming you have just [compiled ikaros](https://github.com/ikaros-project/ikaros/wiki/Compile) and is standing in the Build directory, use the following command to start:
 
 ```
 ../Bin/ikaros
