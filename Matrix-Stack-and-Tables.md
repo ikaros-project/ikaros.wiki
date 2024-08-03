@@ -62,3 +62,10 @@ table.resize(0,3);  // Clear the table by setting the number of rows to 0.
 table.print();
 ```
 
+Convert the table to CSV format and print it
+
+```C++
+
+std::cout << table.csv() << std::endl;
+```
+
