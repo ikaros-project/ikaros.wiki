@@ -19,6 +19,8 @@ To access the parameter in code first define a paramater in the module class  th
 parameter p; // In the class declaration
 
 Bind(p, "param"); // In the Init-function
+
+std::cout << p << std::endl; // In the Tick-function; would print the value 123.45
 ```
 
 
