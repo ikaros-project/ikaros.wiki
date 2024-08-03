@@ -1,12 +1,8 @@
 Run Ikaros
 ```
-../Bin/ikaros [PATH TO YOUR IKG FILE]
+../Bin/ikaros
 ```
-Connect to web interface using a browser
-
-```
-127.0.0.1:8000
-```
+Open a browser and enter the URL http://localhost:8000
 
 ***
 
