@@ -69,3 +69,18 @@ Convert the table to CSV format and print it
 std::cout << table.csv() << std::endl;
 ```
 
+# Stacks
+
+Stacks operates in the same way as table except that the data pushed or popped can be a matrix of any dimensionalilty.
+
+```C++
+matrix stack(10,3,3); // The table T can contain maximally 10 matrices of size 3x3.
+stack.resize(0,3,3);  // Clear the stack by setting the number of rows to 0.
+
+stack.push({{1, 2,3},{4, 5, 6},{7, 8, 9}}); // Push a matrix on the stack
+
+matrix sub(3,3);
+sub.pop(stack); // Pop the matrix from the stack again and place it into sub
+
+```
+
