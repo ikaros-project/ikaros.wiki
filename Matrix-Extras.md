@@ -8,7 +8,7 @@ Every matrix has a function called last() that gives the value of the matrix fro
 Tick()
 {
    matrix L;
-   L = M.last();
+   L = M.last();  /// Assuming M is a member of the module object
 
    if(M != M.last())
    {
