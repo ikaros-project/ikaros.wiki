@@ -26,6 +26,29 @@ std::cout << p << std::endl; // In the Tick-function; would print the value 123.
 
 ## rate
 
+A rate parameter is similar to a number parameter except that it scales with tick duration in the kernel. The rate is based on a tick duration of 1 second. If the kernel runs 10 ticks per second, the rate parameter will be divided by 10 when accessed. If the parameter is set to 20, the value that is obtained will be 2.
+
+```xml
+<parameter name="myrate" type="number" default="20" />
+``
+
+```C++
+   parameter my_rate;
+```
+
+In tick:
+
+```C++
+std::cout << my_rate << std::endl; // Will print 2
+```
+
+A rate parameter can be set and then be read back scaled to the dick duration:
+
+```C++
+my_rate = 55;
+std::cout << my_rate << std::endl; // Will print 5.5 if the tick duarion is 0.1 (100 ms).
+```
+
 ## string
 
 ## bool
