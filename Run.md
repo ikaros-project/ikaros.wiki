@@ -1,11 +1,11 @@
 Run Ikaros
 
-1. Assuming you have just build ikaros and is standing in the Build directory, use th following command to start:
+1. Assuming you have just build ikaros and is standing in the Build directory, use the following command to start:
 
 ```
-.../Bin/ikaros
+../Bin/ikaros
 ```
-3. Open a browser and enter the URL http://localhost:8000.
+2. Open a browser and enter the URL http://localhost:8000.
 
 ***
 
