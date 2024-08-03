@@ -4,15 +4,48 @@ This example describes a minimal module class that demonstrates some basic aspec
 
 ## Minimal class file
 
-The file below describes a minimal class file the declares one input, one output and three parameters. The input and outputs are named INPUT and OUTPUT buth they can be named anything. By convention, inputs and outputs are named with capital letters.
+The file below describes a minimal class file the declares one input, one output and three parameters. The input and outputs are named INPUT and OUTPUT buth they can be named anything. By convention, inputs and outputs are named with capital letters. This file should be saved as "MyModule.ikc".
 
 ```xml
 <class name="MyModule">
-   <input name="INPUT" description="The input to the module names INPUT" />
-   <output name="OUTPUT" description="The output from the module names OUTPUT" />
-   <parameter name="alpha" type="number" default="42" description="This is a numerical parameter" />
-   <parameter name="beta" type="string" default="abc" description="This is a string parameter" />
-   <parameter name="gamma" type="bool" default="false" description="This is a boolean parameter" />
+      <input name="INPUT" description="The input to the module names INPUT" />
+      <output name="OUTPUT" description="The output from the module names OUTPUT" />
+      <parameter name="alpha" type="number" default="42" description="This is a numerical parameter" />
+      <parameter name="beta" type="string" default="abc" description="This is a string parameter" />
+      <parameter name="gamma" type="bool" default="false" description="This is a boolean parameter" />
 </class>
 ```
 
+## Minimal C++ file
+
+Below is an example of a minimal C++ file for the class file above. This file should be saved as "MyModule.cc".
+```C++
+#include "ikaros.h"
+
+using namespace ikaros;
+
+class MyModule: public Module
+{
+    parameter alpha;
+    parameter beta;
+    parameter gamma;
+    matrix input;
+    matrix output;
+
+    void Init()
+    {
+        Bind(input, "input");
+        Bind(output, "output");
+        Bind(alpha, "alpha");
+        Bind(beta, "beta");
+        Bind(gamma, "gamma");
+    }
+
+    void Tick()
+    {
+        output.copy(data);
+    }
+};
+
+INSTALL_CLASS(MyModule)
+```
