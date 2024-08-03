@@ -1,1 +1,1 @@
-More information can be found ar the project web site: [ikaros-project](http://ikaros-project.org).
+More information can be found at the project web site: [ikaros-project](http://ikaros-project.org).
