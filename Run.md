@@ -1,15 +1,9 @@
 Run Ikaros
 
-1. Open the terminal and move to the ikaros directory:
+1. Assuming you have just build ikaros and is standing in the Build directory, use th following command to start:
 
 ```
-cd IKAROS_DIRECTORY
-```
-
-2. Start ikaros
-
-```
-Bin/ikaros
+.../Bin/ikaros
 ```
 3. Open a browser and enter the URL http://localhost:8000.
 
