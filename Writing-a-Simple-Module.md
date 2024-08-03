@@ -47,5 +47,5 @@ class MyModule: public Module
     }
 };
 
-INSTALL_CLASS(MyModule)
+INSTALL_CLASS(MyModule) // Install the class in the Ikaros kernel
 ```
