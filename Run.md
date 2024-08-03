@@ -13,7 +13,7 @@ This will show the interactive editor where you can open and run models or build
 
 It is possible to select which model to run from the command line and to set a number of parameters that control the execution:
 
-usage: ikaros [options] [variable=value] [filename]
+        usage: ikaros [options] [variable=value] [filename]
 
         Command line options:
 
