@@ -30,25 +30,8 @@ It is possible to select which model to run from the command line and to set a n
 Variables that are set at the command line are inherited from the top group and accessible in all groups and modules.
 
 ***
-Most of the modules have example files of howto use the modules that can be found using the Open dialog. 
+Most of the modules have example files of howto use the modules that can be found using the Open button in the system inspector. These examples are often named module_test.
 
-If you want to read an image using the **InputJPEG** module folder **../Source/Modules/IOModules/FileInput/InputJPEG/Examples/** will contain a working example.
-```
-../Bin/ikaros ../Source/Modules/IOModules/FileInput/InputJPEG/Examples/InputJPEG_color_test.ikg
-```
-
-In the **../Examples/** folder more example files can be found using multiple modules. 
-```
-../Bin/ikaros ../Examples/ImageProcessing/HarrisDetector_test.ikg   
-```
-Also user controls for the graphical interface can be tested
-```
-../Bin/ikaros ../Examples/WebUI-Demos/web_ui_2_gallery.ikg
-```
-
-
-
-More info how to run Ikaros at [ikaros-project.org](http://www.ikaros-project.org/running/)
 
 ***
 
