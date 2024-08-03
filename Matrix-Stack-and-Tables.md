@@ -1,3 +1,5 @@
+# Tables
+
 Matrices can be put into a stack using the function push() and removed with the function pop().
 
 To define a table there rows are added one by one, first declare a matrix that will fit all the rows, then use push to add each row.
@@ -12,7 +14,7 @@ To define a table there rows are added one by one, first declare a matrix that w
     matrix b = {2, 3, 4};
     matrix c = {7, 6, 5};
 
-   // Pus the first two rows
+   // Push the first two rows
     T.push(a);
     T.push(b);
 
@@ -30,3 +32,33 @@ To define a table there rows are added one by one, first declare a matrix that w
     T.print("T"); // The table is now a 2x3 matrix again
 
 ```
+
+# Naming dimensions
+
+Individual elements of a dimensions can be named:
+
+```C++
+m.set_labels(0, "Row1", "Row2");
+m.set_labels(1, "Col1", "Col2, Col3");
+m.print();
+```
+
+For a matrix used as a table it is useful to name the different columns:
+
+```C++
+matrix table(10,3); // The table can contain maximally 10 rows with 3 columns each.
+table.set_name ("My Table");
+table.set_labels(1, "A", "B, C");
+table.resize(0,3);  // Clear the table by setting the number of rows to 0.
+
+ // Add some data in rows
+  
+    table.push({1, 2, 3});
+    table.push({2, 3, 4});
+    table.push({-2,0,12});
+
+// Print the table
+
+table.print();
+```
+
