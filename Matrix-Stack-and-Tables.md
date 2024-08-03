@@ -81,6 +81,5 @@ stack.push({{1, 2,3},{4, 5, 6},{7, 8, 9}}); // Push a matrix on the stack
 
 matrix sub(3,3);
 sub.pop(stack); // Pop the matrix from the stack again and place it into sub
-
 ```
 
