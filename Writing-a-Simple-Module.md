@@ -43,11 +43,7 @@ class MyModule: public Module
 
     void Tick()
     {
-    if(input.connected())
-           std::cout << "The input is connected" << std::endl;
-
-        if(gamma)
-           output.copy(input); // Copy the input to the output if gamma is true (assuming the input fits in the output)
+        // Process the input and produce the output here
     }
 };
 
