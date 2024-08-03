@@ -26,7 +26,7 @@ using namespace ikaros;
 
 class MyModule: public Module
 {
-    parameter alpha;
+    parameter alpha; // Define variables for inputs, outputs and parameters
     parameter beta;
     parameter gamma;
     matrix input;
@@ -34,9 +34,9 @@ class MyModule: public Module
 
     void Init()
     {
-        Bind(input, "input");
+        Bind(input, "input"); // Get the inputs and outputs and bid then to matrices
         Bind(output, "output");
-        Bind(alpha, "alpha");
+        Bind(alpha, "alpha"); // Get parameters and bind them to member variables
         Bind(beta, "beta");
         Bind(gamma, "gamma");
     }
