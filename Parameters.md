@@ -30,7 +30,7 @@ A rate parameter is similar to a number parameter except that it scales with tic
 
 ```xml
 <parameter name="myrate" type="number" default="20" />
-``
+```
 
 ```C++
    parameter my_rate;
