@@ -51,7 +51,7 @@ In this case, C must be either empty or have the same dimensionality as A and B.
 
 # Matrix reduce functions
 
-These are functions that operate on all the elements of a matrix and produces a scalar result:
+These are functions that operate on all the elements of a matrix and produce a scalar result:
 
 ```C++
 float sum();
