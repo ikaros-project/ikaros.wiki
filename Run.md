@@ -1,4 +1,4 @@
-Running Ikaros
+# Running Ikaros
 
 1. Assuming you have just [compiled ikaros](https://github.com/ikaros-project/ikaros/wiki/Compile) and is standing in the Build directory, use the following command to start:
 
@@ -10,6 +10,23 @@ Running Ikaros
 This will show the interactive editor where you can open and run models or build your own.
 
 # Command line options
+
+It is possible to select which model to run from the command line and to set a number of parameters that control the execution:
+
+usage: ikaros [options] [variable=value] [filename]
+
+        Command line options:
+
+        -S (start):  start-up automatically without waiting for commands from WebUI
+        -b (batch_mode): start automatically and quit when execution terminates
+        -d (tick_duration): duration of each tick
+        -h (help): list command line options [true]
+        -r (real_time): run in real-time mode
+        -s (stop): stop Ikaros after this tick [-1]
+        -w (webui_port): port for ikaros WebUI [8000]
+
+    filename :   ikg-file to load
+
 
 
 
