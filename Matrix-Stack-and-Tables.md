@@ -62,7 +62,7 @@ table.resize(0,3);  // Clear the table by setting the number of rows to 0.
 table.print();
 ```
 
-Convert the table to CSV format and print it
+Convert the table to CSV format and print it. A different separator can be supplied to the csv-function for alternative formats. The default is a comma.
 
 ```C++
 
