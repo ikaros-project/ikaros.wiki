@@ -105,7 +105,8 @@ matrix my_matrix; // In class declaration
 Bind(my_matrix, "mymatrix"); // In Init-function.
 
 std::cout << my_matrix << std::endl; // Will print {{1, 2, 3},{4, 5, 6}}
-``
+```
+
 ## Options
 
 ## Controls
