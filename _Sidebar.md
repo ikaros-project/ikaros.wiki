@@ -14,6 +14,8 @@
 
 - [Writing a Simple Module](https://github.com/ikaros-project/ikaros/wiki/Writing-a-Simple-Module)
 - [Parameters](https://github.com/ikaros-project/ikaros/wiki/Parameters)
+- [Inputs](https://github.com/ikaros-project/ikaros/wiki/Inputs)
+- [Outputs](https://github.com/ikaros-project/ikaros/wiki/Outputs)
 
 ## Data Structures
 
