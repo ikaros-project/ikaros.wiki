@@ -1,4 +1,4 @@
-_We are transitioning to version 3 of Ikaros. All information in the wiki may not be up to date._
+_We are transitioning to version 3 of Ikaros. The wiki described Ikaros version 2 but the repository still contains the code for version 2._
 
 Here you can find information on howto [install](https://github.com/ikaros-project/ikaros/wiki/Installing), [compile](https://github.com/ikaros-project/ikaros/wiki/Compile) and [run](https://github.com/ikaros-project/ikaros/wiki/Run) ikaros.
 
