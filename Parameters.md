@@ -1,4 +1,4 @@
-Parameters in Ikaros can be numbers, strings, boolean, matrices or rate.
+Parameters in Ikaros can be numbers, strings, boolean, matrices or rate. They are declared both in the class file (ikc) and in the C++ implementation in the class declaration and accessed through the Bind-function in the Init-function of the module.
 
 ## number
 
