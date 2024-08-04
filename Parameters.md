@@ -69,6 +69,8 @@ std::cout << my_string << std::endl; // Will print "abc"
 
 ## Bool parameters
 
+Bool parameters are declared in the class file in eth same way as other parameters:
+
 ```xml
 <parameter name="mybool" type="bool" default="false" />
 ```
