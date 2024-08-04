@@ -97,7 +97,7 @@ Matrix parameters differs from other parameters in that they are bound to a matr
 <parameter name="mymatrix" type="matrix" default="1, 2, 3; 4, 5, 6" />
 ```
 
-Ini the code:
+In the code:
 
 ```C++
 matrix my_matrix; // In class declaration
@@ -109,7 +109,34 @@ std::cout << my_matrix << std::endl; // Will print {{1, 2, 3},{4, 5, 6}}
 
 ## Options
 
+By setting the options attribute for a parameter, the allowed values are limited to those listed in the attributes. How this works depends on the type of the parameter. This is how options are set for a number parameter:
+
+```xml
+<parameter name="x" type="number" options="A,B,C" />
+```
+
+The value of options is a comma separated list of possible values. For a number parameter this is translated to an integer for each possible value. For the options list "A,B,C" the number parameter is set to 0, 1, or 3.
+
+For a string parameters, the string value will be set to either of "A", "B", or "C".
+
+When assigning a value to a parameter with options set, the value will be mapped to one of the allowed values.
+
 ## Controls
+
+It is possible to select which type of control should be used in the Web-interface by specifying the control attribute in a parameter. For example, the following specification will use a checkbox for tor the boolean value (which is the default):
+
+```xml
+<parameter name="mybool" type="bool" default="false" control="checkbox" />
+```
+
+Possible control types are
+
+- textedit
+- checkbox
+- slider
+- menu
+
+For a menu, it is also necessary to specify the possible choices in an options attribute.
 
 ## Converting parameters between types
 
