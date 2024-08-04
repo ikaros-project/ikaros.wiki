@@ -42,16 +42,48 @@ In tick:
 std::cout << my_rate << std::endl; // Will print 2
 ```
 
-A rate parameter can be set and then be read back scaled to the dick duration:
+A rate parameter can be set and then be read back scaled by the dick duration:
 
 ```C++
 my_rate = 55;
-std::cout << my_rate << std::endl; // Will print 5.5 if the tick duarion is 0.1 (100 ms).
+std::cout << my_rate << std::endl; // Will print 5.5 if the tick duration is 0.1 (100 ms).
 ```
 
 ## String parameters
 
+ A string parameter holds a string value. It is also used in places for lists of comma separated string values.
+
+```xml
+<parameter name="mystring" type="string" default="abc" />
+```
+
+In the code:
+
+```C++
+parameter my_string; // In class declaration
+
+Bind(my_string, "mystring"); // In Init-function.
+
+std::cout << my_string << std::endl; // Will print "abc"
+
+
 ## Bool parameters
+
+```xml
+<parameter name="mybool" type="bool" default="false" />
+```
+
+Permissible true values for bools are:
+
+- true
+- True
+- TRUE
+- on
+- On
+- ON
+- yes
+- YEs
+- YES
 
 ## Matrix parameters
 
