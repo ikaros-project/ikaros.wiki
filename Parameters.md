@@ -85,6 +85,8 @@ Permissible true values for bools are:
 - YEs
 - YES
 
+All other values are considered false.
+
 ## Matrix parameters
 
 ## Options
