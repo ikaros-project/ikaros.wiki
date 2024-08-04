@@ -55,3 +55,9 @@ std::cout << my_rate << std::endl; // Will print 5.5 if the tick duarion is 0.1 
 
 ## matrix
 
+## Options
+
+## Controls
+
+## Converting parameters between types
+
