@@ -20,6 +20,9 @@ The size attribute sets the dimensions of the output. The value for this attribu
 
 ```xml
 size = "10"   fixed single dimension output
+size = "3,4"  fixed 3x4 matrix as output
+size = "@s"   size set from parameter s
+
 ```
 
 To access an output in the code first declare it as a matrix in the class for the module:
