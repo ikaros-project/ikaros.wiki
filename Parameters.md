@@ -1,6 +1,6 @@
 Parameters in Ikaros can be numbers, strings, boolean, matrices or rate. They are declared both in the class file (ikc) and in the C++ implementation in the class declaration and accessed through the Bind-function in the Init-function of the module.
 
-## number
+## Number parameters
 
 A number parameter defines a numerical value to be used in a module. Numbers are stored internally as double. A number parameter is defined in the following way in a class file:
 
@@ -24,7 +24,7 @@ std::cout << p << std::endl; // In the Tick-function; would print the value 123.
 ```
 
 
-## rate
+## Rate parameters
 
 A rate parameter is similar to a number parameter except that it scales with tick duration in the kernel. The rate is based on a tick duration of 1 second. If the kernel runs 10 ticks per second, the rate parameter will be divided by 10 when accessed. If the parameter is set to 20, the value that is obtained will be 2.
 
@@ -49,11 +49,11 @@ my_rate = 55;
 std::cout << my_rate << std::endl; // Will print 5.5 if the tick duarion is 0.1 (100 ms).
 ```
 
-## string
+## String parameters
 
-## bool
+## Bool parameters
 
-## matrix
+## Matrix parameters
 
 ## Options
 
