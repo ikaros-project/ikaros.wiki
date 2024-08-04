@@ -65,7 +65,7 @@ parameter my_string; // In class declaration
 Bind(my_string, "mystring"); // In Init-function.
 
 std::cout << my_string << std::endl; // Will print "abc"
-
+``
 
 ## Bool parameters
 
@@ -91,6 +91,21 @@ All other values are considered false.
 
 ## Matrix parameters
 
+Matrix parameters differs from other parameters in that they are bound to a matrix rather than a parameter. They are declared in the same way as other parameters:
+
+```xml
+<parameter name="mymatrix" type="matrix" default="1, 2, 3; 4, 5, 6" />
+```
+
+Ini the code:
+
+```C++
+matrix my_matrix; // In class declaration
+
+Bind(my_matrix, "mymatrix"); // In Init-function.
+
+std::cout << my_matrix << std::endl; // Will print {{1, 2, 3},{4, 5, 6}}
+``
 ## Options
 
 ## Controls
