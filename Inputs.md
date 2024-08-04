@@ -15,7 +15,7 @@ A text description used for documentation.
 
 ## flatten
 
-The flatten attribute is optional and if set to true all connections to this input are flattened into a single row.
+The flatten attribute is optional and if set to true all connections to this input are flattened into a single row. This is useful when the organization of the input values does not matter.
 
 ```xml
 <input name="INPUT" description="My input" flatten ="true" />
