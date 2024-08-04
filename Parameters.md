@@ -75,7 +75,7 @@ Bool parameters are declared in the class file in eth same way as other paramete
 <parameter name="mybool" type="bool" default="false" />
 ```
 
-Permissible true values for bools are:
+Permissible true string values for bools are:
 
 - true
 - True
