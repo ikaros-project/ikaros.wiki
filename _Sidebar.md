@@ -13,6 +13,7 @@
 ## Writing Modules
 
 - [Writing a Simple Module](https://github.com/ikaros-project/ikaros/wiki/Writing-a-Simple-Module)
+- [Parameters](https://github.com/ikaros-project/ikaros/wiki/Parameters)
 
 ## Data Structures
 
