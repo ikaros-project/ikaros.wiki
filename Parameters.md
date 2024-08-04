@@ -112,3 +112,15 @@ std::cout << my_matrix << std::endl; // Will print {{1, 2, 3},{4, 5, 6}}
 
 ## Converting parameters between types
 
+Parameters are generally converted to the appropriate type when used in code where allowed by C++.
+
+For example, numbers can be assigned string and bool that are automatically converted to numbers:
+
+```C++
+parameter b; // A boolean parameter
+
+b = true; // All these lines set the parameter to true
+b = 1;
+b = "true";
+```
+
