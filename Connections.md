@@ -1,6 +1,6 @@
 Assume the module A has an output with three dimension of sizes 3, 5, and 5.
 
-# Full Specification of Ranges in Connections
+## Full Specification of Ranges in Connections
 
 We connect the output A.OUTPUT to an input of module B called B.INPUT:
 
