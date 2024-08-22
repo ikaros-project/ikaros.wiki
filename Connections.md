@@ -125,6 +125,8 @@ A special case occurs when only a single index is used for a dimension. In This 
 
 # Rules for implicit range specifications
 
+The rules for implicit source and target ranges are complicated but in most cases the result is what you would expect so it is not necessary to understand these rules in detail in most case.
+
 For sources:
 
 1. When the number of dimensions specified are lower than that of the source, empty brackets will be implicitly added for the missing dimensions. (e.g. OUTPUT = OUTPUT [] = OUTPUT[][] = OUTPUT[][][] for an output of three dimensions; OUTPUT[1][2] = OUTPUT[1][2][] etc).
@@ -133,13 +135,13 @@ For sources:
 
 For targets:
 
-1. If no ranges are specified, i.e., there are no brackets, the input will get the full ranges of the connected output (e.g. INPUT = INPUT[0:3][2:4][0:5] in the example)).
+1. If no ranges are specified, i.e., there are no brackets, the input will get the full _size_ of yje ranges of the connected output (e.g. INPUT = INPUT[0:3][2:4][0:5] in the example. The target ranges will always start at  for each dimension if not specified).
 
-2. If some empty ranges are specified their ranges will be calculated form the source in the following way:
+2. If some empty ranges are specified with empty brackets their ranges will be calculated form the source in the following way:
 
 2a. If a dimension of the target contains a single index, this dimension is omitted for this calculation. (e.g. for OUTPUT[0:3][3][0:5] the ranges that are used will be [0:3][0:5]).
 
-2b. 
+2b. The target ranges are filled in from left to right from the source. For the final target range will receive the range [0:_n_] where _n_ is the product of the sizes of the remaining source ranges.
 
 ## Examples
 
