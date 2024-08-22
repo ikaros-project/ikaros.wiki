@@ -150,9 +150,9 @@ OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT = INPUT[:5][:5]
 OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT[][] = INPUT[:5][:5]
 OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT[] = INPUT[:25]
 
-OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT = INPUT[0:3][0:2][0:2]
-OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[] = INPUT[0:12]
-OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][] = INPUT[[0:3][0:4] ***** MERGING THE FINAL DIMENSIONS ****
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][0:3] => INPUT = INPUT[0:3][0:2][0:2]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][0:3] => INPUT[] = INPUT[0:12]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][0:3] => INPUT[][] = INPUT[[0:3][0:4] ***** MERGING THE FINAL DIMENSIONS ****
 OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][][] = INPUT[0:3][0:2][0:2]
 OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][][] = INPUT[1][0:2][0:2]
 OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[0][][] = INPUT[0][0:3][0:4]
