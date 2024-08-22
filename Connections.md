@@ -135,7 +135,7 @@ For sources:
 
 For targets:
 
-1. If no ranges are specified, i.e., there are no brackets, the input will get the full _size_ of yje ranges of the connected output (e.g. INPUT = INPUT[0:3][2:4][0:5] in the example. The target ranges will always start at  for each dimension if not specified).
+1. If no ranges are specified, i.e., there are no brackets, the input will get the full _size_ of the ranges of the connected output (e.g. INPUT = INPUT[0:3][2:4][0:5] in the example. The target ranges will always start at  for each dimension if not specified).
 
 2. If some empty ranges are specified with empty brackets their ranges will be calculated form the source in the following way:
 
