@@ -6,7 +6,7 @@ We connect the output A.OUTPUT to an input of module B called B.INPUT:
 
 ```xml
 <connection 
-    source = "A.OUTPUT[0:3][0:5][0:5]" 
+    source = "A.OUTPUT[0:3][0:5][0:5]"
     target = "B.INPUT[0:3][0:5][0:5]" 
 />
 ```
@@ -25,9 +25,12 @@ When no ranges are specified, the range of the target will be that of the output
 ```
 
 
+
+This is equivalent to the full specification above.
+
 # Copying Parts of an Output
 
-To copy a smaller part of out output to an input a smaller range can be specified:
+To copy a smaller part of the output to an input, a smaller range can be specified:
 
 ```xml
 <connection 
@@ -36,7 +39,7 @@ To copy a smaller part of out output to an input a smaller range can be specifie
 />
 ```
 
-This will only copy a smaller part of the output matrix. The ranges fro the source and target need not be the same. If the source and target range do not contain the same number of elements, the copying will stop once the smaller range has been exhausted. The result may not be what you expected. For example, in the case below, all the data in the output will be copied to the row at [0][0] in the INPUT:
+This will only copy a part of the output matrix. The ranges for the source and target need not be the same. If the source and target range do not contain the same number of elements, the copying will stop once the smaller range has been exhausted. The result may not be what you expected. For example, in the case below, all the data in the output will be copied to the row at [0][0] in the INPUT:
 
 ```xml
 <connection 
@@ -65,24 +68,38 @@ for(i=0; i<1; i++)
          INPUT(i,j,k) = received data from A
 ```
 
-
 Writing a single value [i] as a range is actually short for [i:i+1] as can be seen in the peseudocode above.
 
+# Unequal matrix dimensions
 
-
-
-This is equivalent to the full specification above.
-
-# Partial Specification of Source Ranges
-
-It is possible to only supply ranges for some of the dimensions:
+The dimensionality of the output and input need not be the same. Below, the input has is two-dimensional and the output is three-dimensional and the connection picks out a submatrix of the output matrix.
 
 ```xml
 <connection 
-    source = "A.OUTPUT[][2:4][]" 
-    target = "B.INPUT"
+    source = "A.OUTPUT[2][0:5][0:5]"
+    target = "B.INPUT[0:5][0:5]" 
 />
 ```
+
+Another example would be to flatten the output and putiing it in a single row:
+
+```xml
+<connection 
+    source = "A.OUTPUT[2][0:5][0:5]"
+    target = "B.INPUT[0:25]" 
+/>
+
+```
+# Partial Specification of Source Ranges
+
+It is possible to only supply empty brackets for some of the dimensions. This will automatically fill in the full range for that dimension.
+
+```xml
+<connection 
+    source = "A.OUTPUT[2][0:5][0:5]"
+    target = "B.INPUT[0:25]" 
+/>
+
 
 Here, the full first dimension is copied and only the range 2:4 for the second and the full final dimension. This is equivalent to writing, that is, the empty brackets are filled in with the total size for that dimension:
 
@@ -93,7 +110,7 @@ Here, the full first dimension is copied and only the range 2:4 for the second a
 />
 ```
 
-The input is set to the resulting sizes but staring each dimension at 0, thus, this is equivalent to:
+The input is set to the resulting sizes but starting each dimension at 0, thus, this is equivalent to:
 
 
 ```xml
@@ -106,4 +123,35 @@ The input is set to the resulting sizes but staring each dimension at 0, thus, t
 A special case occurs when only a single index is used for a dimension. In This case, the dimension of the INPUT will be reduced. For example:
 
 
+# Rules for implicit range specifications
+
+For sources:
+
+1. When the number of dimensions specified are lower than that of the source, empty brackets will be implicitly added for the missing dimensions. (e.g. OUTPUT = OUTPUT [] = OUTPUT[][] = OUTPUT[][][] for an output of three dimensions; OUTPUT[1][2] = OUTPUT[1][2][] etc).
+
+2. The empty ranges are filled in with the full range of that dimension (e.g. OUTPUT[][][] = OUTPUT[0:3][2:4][0:5] in the example).
+
+For targets:
+
+1. If no ranges are specified, i.e., there are no brackets, the input will get the full ranges of the connected output (e.g. INPUT = INPUT[0:3][2:4][0:5] in the example)).
+
+2. If some empty ranges are specified their ranges will be calculated form the source in the following way:
+
+2a. If a dimension of the target contains a single index, this dimension is omitted for this calculation. (e.g. for OUTPUT[0:3][3][0:5] the ranges that are used will be [0:3][0:5]).
+
+2b. 
+
+OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT = INPUT[:5][:5]
+OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT[][] = INPUT[:5][:5]
+OUTPUT[2] => OUTPUT[2][:5][:5] => INPUT[] = INPUT[:25]
+
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT = INPUT[0:3][0:2][0:2]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[] = INPUT[0:12]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][] = INPUT[[0:3][0:4] ***** MERGING THE FINAL DIMENSIONS ****
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][][] = INPUT[0:3][0:2][0:2]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][][] = INPUT[1][0:2][0:2]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[0][][] = INPUT[0][0:3][0:4]
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][1][] = INPUT[0:3][1][0:4] *** WHY WOULD YOU DO OTHIS? ***
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[][][][] = ERROR
+OUTPUT[][2:4][0:3] => OUTPUT[0:3][2:4][3:5] => INPUT[2][][][] = INTPUT[0:3][0:2][0:2] = OK
 
