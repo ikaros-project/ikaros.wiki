@@ -13,7 +13,7 @@ We connect the output A.OUTPUT to an input of module B called B.INPUT:
 
 This will copy the full output of A to B.
 
-# Implicit Specification of Ranges in Connections
+## Implicit Specification of Ranges in Connections
 
 When no ranges are specified, the range of the target will be that of the output which will also be used by the input.
 
@@ -28,7 +28,7 @@ When no ranges are specified, the range of the target will be that of the output
 
 This is equivalent to the full specification above.
 
-# Copying Parts of an Output
+## Copying Parts of an Output
 
 To copy a smaller part of the output to an input, a smaller range can be specified:
 
@@ -90,7 +90,7 @@ Another example would be to flatten the output and putiing it in a single row:
 />
 
 ```
-# Partial Specification of Source Ranges
+## Partial Specification of Source Ranges
 
 It is possible to only supply empty brackets for some of the dimensions. This will automatically fill in the full range for that dimension.
 
