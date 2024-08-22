@@ -99,7 +99,7 @@ It is possible to only supply empty brackets for some of the dimensions. This wi
     source = "A.OUTPUT[2][0:5][0:5]"
     target = "B.INPUT[0:25]" 
 />
-
+```
 
 Here, the full first dimension is copied and only the range 2:4 for the second and the full final dimension. This is equivalent to writing, that is, the empty brackets are filled in with the total size for that dimension:
 
