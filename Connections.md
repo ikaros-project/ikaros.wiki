@@ -81,7 +81,7 @@ The dimensionality of the output and input need not be the same. Below, the inpu
 />
 ```
 
-Another example would be to flatten the output and putiing it in a single row:
+Another example would be to flatten the output and putting it in a single row:
 
 ```xml
 <connection 
@@ -139,7 +139,7 @@ For targets:
 
 2. If some empty ranges are specified with empty brackets their ranges will be calculated form the source in the following way:
 
-2a. If a dimension of the target contains a single index, this dimension is omitted for this calculation. (e.g. for OUTPUT[0:3][3][0:5] the ranges that are used will be [0:3][0:5]).
+2a. If a dimension of the source contains a single index, this dimension is omitted for this calculation. (e.g. for OUTPUT[0:3][3][0:5] the ranges that are used will be [0:3][0:5]).
 
 2b. The target ranges are filled in from left to right from the source. For the final target range will receive the range [0:_n_] where _n_ is the product of the sizes of the remaining source ranges.
 
