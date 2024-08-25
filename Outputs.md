@@ -1,3 +1,5 @@
+The sizes of outputs in a _group_ are calculated automatically based in the connections to it and should not be set explicitly.
+
 Outputs from a _module_ are declared in the class file for the module.
 
 ```xml
