@@ -1,4 +1,4 @@
-Outputs from a module are declared in the class file for the module.
+Outputs from a _module_ are declared in the class file for the module.
 
 ```xml
 <output name="OUTPUT" description="My output" size="10" />
