@@ -1,4 +1,4 @@
-_We are transitioning to version 3 of Ikaros. The wiki described Ikaros version 3 but the repository still contains the code for version 2._
+This is the wiki for version 3 of Ikaros released in September 2024 and contains mostly correct information about the latest current version.
 
 Here you can find information on howto [install](https://github.com/ikaros-project/ikaros/wiki/Installing), [compile](https://github.com/ikaros-project/ikaros/wiki/Compile) and [run](https://github.com/ikaros-project/ikaros/wiki/Run) ikaros.
 
