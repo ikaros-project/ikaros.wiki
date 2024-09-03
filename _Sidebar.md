@@ -26,6 +26,10 @@
 - [Ranges](https://github.com/ikaros-project/ikaros/wiki/ranges)
 - [Dictionaries](https://github.com/ikaros-project/ikaros/wiki/dictionaries)
 
+## Timing
+
+[Timing](https://github.com/ikaros-project/ikaros/wiki/Timing-Functions)
+
 # Epi the Robot
 [Epi github](https://github.com/birgerjohansson/Epi/wiki)
 
