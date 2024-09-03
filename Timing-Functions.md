@@ -1,10 +1,12 @@
 ## Timing
 
-Timing is set by the *real-time* flag together with the desired *tick_duation*. Tick_duration defaults to 1 s.
+Ikaros can run in either real-time mode or simulated real-time mode.
+
+The timing is set by the *real-time* flag together with the desired *tick_duation*. Tick_duration defaults to 1 s.
 
 All times are set in seconds as a double.
 
-Ikaros can run in either real-time mode or simulated real-time mode.
+
 
 The following functions should be used for all timing calculations and work both in real-time and simulated time.
 
