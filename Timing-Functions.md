@@ -22,4 +22,4 @@ The following functions should be used for all timing calculations and work both
 
 GetLag() returns the lag at the time of calling and can be used to adjust for jitter within a module. It is not necessarily the same as the *lag* value in the kernel.
 
-On Mac OS the timing error is below 0.2 microseconds.
+On Mac OS the timing error is below 0.2 microseconds in real-time mode.
