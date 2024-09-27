@@ -16,6 +16,7 @@
 - [Parameters](https://github.com/ikaros-project/ikaros/wiki/Parameters)
 - [Inputs](https://github.com/ikaros-project/ikaros/wiki/Inputs)
 - [Outputs](https://github.com/ikaros-project/ikaros/wiki/Outputs)
+- [Module Functions](https://github.com/ikaros-project/ikaros/wiki/Module_Functions)
 
 ## Data Structures
 
