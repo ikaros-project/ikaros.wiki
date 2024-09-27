@@ -21,3 +21,10 @@ Get timing information:
     double GetNominalTime(); // Get the time since start-up if timing was perfect
     double GetLag(); // Get the lag compared to perfect timing
 ```
+
+In general GetTime() should be used by modules rather than GetRealTime() or GetNominalTime(). The GetTime() function returns the real-time in real-time mode and the nominal time in play or fast-forward mode.
+
+GetRealTime() can be used in modules that need to compensate for the fact that Tick() does not necessarily run exactly on time.
+
+GetNominalTime() is useful for audio modules that fill an audio buffer based on with the same data even if the execution time is slightly delayed. This secures a correct auidio streem even if the timing is not perfect.
+
