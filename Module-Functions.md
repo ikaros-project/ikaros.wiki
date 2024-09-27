@@ -3,7 +3,7 @@ This a list of functions in the Module class that can be called from a module th
 Print messages or request the kernel terminates:
 
 ```C++
-    bool Notify(int msg, std::string message, std::string path="");
+    bool Notify(int msg, std::string message, std::string path=""); // Print a message and optionally send it to a message to the kernel
 
     bool Print(std::string message);
     bool Warning(std::string message);
