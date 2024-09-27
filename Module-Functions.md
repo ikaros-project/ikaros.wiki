@@ -1,5 +1,12 @@
 This a list of functions in the Module class that can be called from a module that  interacts wit the kernel. (If you feel the need to call kernel functions directly you are probably doing it wrong).
 
+Bind is used to get parameters as well as inputs and outputs:
+
+```C++
+    void Bind(parameter & p, std::string n);
+    void Bind(matrix & m, std::string n);
+```
+
 Print messages or request the kernel terminates:
 
 ```C++
