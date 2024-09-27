@@ -5,10 +5,10 @@ Print messages or request the kernel terminates:
 ```C++
     bool Notify(int msg, std::string message, std::string path=""); // Print a message and optionally send it to a message to the kernel
 
-    bool Print(std::string message);
-    bool Warning(std::string message);
-    bool Debug(std::string message);
-    bool Trace(std::string message);
+    bool Print(std::string message); // Print a message to the log
+    bool Warning(std::string message); // Print a warning to the log
+    bool Debug(std::string message); // Print a debug message to the log
+    bool Trace(std::string message);  // Print a trace message to the log
 ```
 
 Get timing information:
