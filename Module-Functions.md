@@ -14,10 +14,10 @@ Print messages or request the kernel terminates:
 Get timing information:
 
 ```C++
-  tick_count GetTick();
-    double GetTickDuration();
-    double GetTime();
-    double GetRealTime();
-    double GetNominalTime();
-    double GetLag();
+  tick_count GetTick(); // Get the current tick
+    double GetTickDuration(); // Get the tick duration set during start-up
+    double GetTime(); // Get the time since start in decimal seconds; the results depends on the run mode
+    double GetRealTime(); // Get the (actual) real time since start-up
+    double GetNominalTime(); // Get the time since start-up if timing was perfect
+    double GetLag(); // Get the lag compared to perfect timing
 ```
