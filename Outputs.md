@@ -21,12 +21,13 @@ The size attribute sets the dimensions of the output. The value for this attribu
 
 
 ```xml
-size = "10"          fixed single dimension output
-size = "3,4"         fixed 3x4 matrix as output
-size = "@s"          size set from parameter s
-size = "@y,@x"       size set from parameters x and y
-size = "INPUT.size"  size set from an input called INPUT
-size = "@s*2+1"      size set from mathematical expression
+size = "10"           fixed single dimension output
+size = "3,4"          fixed 3x4 matrix as output
+size = "@s"           size set from parameter s
+size = "@y,@x"        size set from parameters x and y
+size = "INPUT.size"   size set from an input called INPUT
+size = "INPUT.size_x" size set from an input called INPUT
+size = "@s*2+1"       size set from mathematical expression
 ```
 
 To access an output in the code first declare it as a matrix in the class for the module:
