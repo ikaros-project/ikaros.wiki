@@ -46,7 +46,7 @@ A rate parameter can be set and then be read back scaled by the dick duration:
 
 ```C++
 my_rate = 55;
-std::cout << my_rate << std::endl; // Will print 5.5 if the tick duration is 0.1 (100 ms).
+std::cout << my_rate << std::endl; // Will print 5.5 if the tick duration is 0.1 (100 ms)
 ```
 
 ## String parameters
@@ -65,7 +65,7 @@ parameter my_string; // In class declaration
 Bind(my_string, "mystring"); // In Init-function.
 
 std::cout << my_string << std::endl; // Will print "abc"
-``
+```
 
 ## Bool parameters
 
