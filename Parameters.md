@@ -33,7 +33,7 @@ A rate parameter is similar to a number parameter except that it scales with tic
 ```
 
 ```C++
-   parameter my_rate;
+parameter my_rate;
 ```
 
 In tick:
