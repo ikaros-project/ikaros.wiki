@@ -62,7 +62,7 @@ In the code:
 ```C++
 parameter my_string; // In class declaration
 
-Bind(my_string, "mystring"); // In Init-function.
+Bind(my_string, "mystring"); // In Init-function
 
 std::cout << my_string << std::endl; // Will print "abc"
 ```
