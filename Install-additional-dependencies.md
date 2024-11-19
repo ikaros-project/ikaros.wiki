@@ -14,7 +14,7 @@ Linux
 ARToolKitPlus is used by the Ikaros module MarkerTracker.
 https://launchpad.net/artoolkitplus
 
-A modified version of ARToolKitPlus can be clones here:
+To intall a modified version of ARToolKitPlus
 
 ```
 git clone https://github.com/birgerjohansson/artoolkitplus
