@@ -17,28 +17,234 @@ git lfs install
 git clone https://github.com/ikaros-project/ikaros.git
 ```
 ## Linux
-### Ubuntu 22.04 LTS 
 
-1. Install dependencies 
+Ikaros can be built on recent Ubuntu, Debian, Fedora, and Arch Linux systems. It requires:
 
-```
-sudo apt-get update && sudo apt-get install cmake g++ libjpeg-turbo8-dev libgsl0-dev libpng-dev libblas-dev curl git git-lfs -y
+- CMake 3.16 or newer
+- A compiler with C++20 support
+- GCC 10 or newer, or Clang 10 or newer
+- BLAS and LAPACK
+- libcurl development files
+- libjpeg development files
+- POSIX thread support
+
+Package names differ between Linux distributions.
+
+### Ubuntu and Debian
+
+These instructions cover Ubuntu 22.04, Ubuntu 24.04, and recent Debian releases.
+
+#### Install required dependencies
+
+```bash
+sudo apt-get update
+sudo apt-get install -y \
+  build-essential \
+  cmake \
+  git \
+  git-lfs \
+  libjpeg-dev \
+  libblas-dev \
+  liblapack-dev \
+  libcurl4-openssl-dev
 ```
 
-Optional FFmpeg. The FFmpeg version from apt-get is old and you need to install a newer version of FFmpeg to use video modules in ikaros.
+#### Install optional image codecs
 
-Install FFmpeg 6 from https://ubuntuhandbook.org/index.php/2023/03/ffmpeg-6-0-released-how-to-install-in-ubuntu-22-04-20-04/ and install the dependencies
+PNG, TIFF, and WebP support are enabled automatically when their development libraries are available:
+
+```bash
+sudo apt-get install -y \
+  libpng-dev \
+  libtiff-dev \
+  libwebp-dev
 ```
-sudo apt-get update && sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev -y
+
+#### Install optional video support
+
+The video modules require the FFmpeg development libraries:
+
+```bash
+sudo apt-get install -y \
+  libavcodec-dev \
+  libavformat-dev \
+  libavutil-dev \
+  libswscale-dev \
+  libswresample-dev \
+  libavdevice-dev
 ```
-2. Enable git lfs 
+
+If these libraries are unavailable, the FFmpeg-dependent modules are omitted from the build.
+
+### Fedora
+
+#### Install required dependencies
+
+```bash
+sudo dnf install -y \
+  gcc-c++ \
+  cmake \
+  git \
+  git-lfs \
+  libjpeg-turbo-devel \
+  blas-devel \
+  lapack-devel \
+  libcurl-devel
 ```
+
+#### Install optional image codecs
+
+```bash
+sudo dnf install -y \
+  libpng-devel \
+  libtiff-devel \
+  libwebp-devel
+```
+
+FFmpeg development packages may require enabling an additional multimedia repository, depending on the Fedora release. If FFmpeg is unavailable, the FFmpeg-dependent modules are omitted.
+
+### Arch Linux
+
+#### Install required dependencies
+
+```bash
+sudo pacman -S --needed \
+  base-devel \
+  cmake \
+  git \
+  git-lfs \
+  libjpeg-turbo \
+  blas \
+  lapack \
+  curl
+```
+
+#### Install optional image and video support
+
+```bash
+sudo pacman -S --needed \
+  libpng \
+  libtiff \
+  libwebp \
+  ffmpeg
+```
+
+### Clone Ikaros
+
+Enable Git LFS:
+
+```bash
 git lfs install
 ```
-3. Clone ikaros-project on github 
-```
+
+Clone the repository:
+
+```bash
 git clone https://github.com/ikaros-project/ikaros.git
+cd ikaros
 ```
+
+### Compile Ikaros
+
+Configure and compile a Release build:
+
+```bash
+cmake -S . -B Build -DCMAKE_BUILD_TYPE=Release
+cmake --build Build --parallel
+```
+
+To create a Debug build instead:
+
+```bash
+cmake -S . -B Build -DCMAKE_BUILD_TYPE=Debug
+cmake --build Build --parallel
+```
+
+The resulting executable is:
+
+```text
+Bin/ikaros
+```
+
+Verify the build:
+
+```bash
+./Bin/ikaros -h
+```
+
+### Optional dependencies
+
+Some hardware and vision modules require additional libraries. CMake omits most optional modules when their dependencies are unavailable.
+
+Common optional dependencies include:
+
+- FFmpeg for video input and streaming
+- Dlib for face detection and recognition
+- libusb for USB hardware such as FadeCandy
+- Dynamixel SDK for Dynamixel-based robot modules
+
+For Ubuntu and Debian, common optional development packages include:
+
+```bash
+sudo apt-get install -y \
+  libusb-1.0-0-dev \
+  libdlib-dev
+```
+
+The Dynamixel SDK must be installed separately.
+
+### Platform limitations
+
+The following modules depend on Apple frameworks and are not built on Linux:
+
+- `AudioInput`
+- `AudioOutput`
+- Apple CoreMIDI input and output modules
+- `AppleVisionFaceDetector`
+
+Audio-processing modules that do not depend on Apple AudioToolbox can still be built.
+
+### Compiler selection
+
+GCC is normally selected automatically. To select it explicitly:
+
+```bash
+cmake -S . -B Build \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DCMAKE_C_COMPILER=gcc \
+  -DCMAKE_CXX_COMPILER=g++
+```
+
+To build with Clang:
+
+```bash
+cmake -S . -B Build-clang \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DCMAKE_C_COMPILER=clang \
+  -DCMAKE_CXX_COMPILER=clang++
+cmake --build Build-clang --parallel
+```
+
+### Running Ikaros
+
+Run a model:
+
+```bash
+./Bin/ikaros path/to/model.ikg
+```
+
+Run in batch mode for a limited number of ticks:
+
+```bash
+./Bin/ikaros -b -s 500 path/to/model.ikg
+```
+
+Start Ikaros and open the WebUI at:
+
+```text
+http://localhost:8000
+```
+
 
 ### Raspberry pi 
 See [[Raspberry pi]]
