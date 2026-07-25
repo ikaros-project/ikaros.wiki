@@ -14,11 +14,11 @@ git lfs install
 
 4. Clone ikaros-project on github 
 ```
-Latest instructions for [installing on Linux](https://github.com/ikaros-project/ikaros/blob/master/docs/LINUX.md)
+
 ```
 ## Linux
 
- [Homebrew The Missing Package Manager for macOS](https://brew.sh)
+Latest instructions for [installing on Linux](https://github.com/ikaros-project/ikaros/blob/master/docs/LINUX.md)
 
 Ikaros can be built on recent Ubuntu, Debian, Fedora, and Arch Linux systems. It requires:
 
