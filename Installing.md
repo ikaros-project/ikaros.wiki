@@ -14,6 +14,7 @@ git lfs install
 
 4. Clone ikaros-project on github 
 ```
+git clone https://github.com/ikaros-project/ikaros.git
 
 ```
 ## Linux
